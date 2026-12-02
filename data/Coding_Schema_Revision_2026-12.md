@@ -29,3 +29,8 @@ The first 12 private worksheet rows contain 11 valid single F values and one amb
 4. How do explicit frames relate to review **creation time**, **edit history**, **Civ VI playtime at review**, and any appropriately available **new snapshot** account/review metadata?
 
 All four remain **exploratory** for a stratified sample of English-labeled negative reviews; the study does not observe all Steam players, verify DLC ownership, or establish update causation. See [v2 Codebook](../CODEBOOK_PILOT.md).
+## Exploratory evidence for the historical-framing hypothesis
+
+A literal regex screen for written mentions of *Civ V / Civilization V / Brave New World* in the **same 200 sampled original texts** produced the following **candidate flags**, 40 reviews per period: 2017 **19**, 2018 **14**, 2019 **10**, 2020 **4**, 2026 **5**. [Case-level screening table](civ5_literal_reference_candidates_200.csv).
+
+These are **literal reference detections only**, not validated thematic coding or proof the author played Civ V. They may miss indirect comparisons and do not measure *waiting for updates*. The student's qualitative observation warrants a second analytic pass that separates **prior-game comparison** from **readiness/update expectation**, and checks explicit self-reports separately. This is a promising exploratory question, not yet a final time-trend claim.
