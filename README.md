@@ -3,9 +3,9 @@
 
 HCDE 410 · Final project (A7) · Wangshu Gao
 
-**[Read the research report](HCDE410_A4_Proposal.ipynb)**
+**Start here: [Read the A7 report notebook](HCDE410_A4_Proposal.ipynb).** You can read the report and its figures directly on GitHub without downloading anything.
 
-This study asks what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how review language varies across five points in the game's development. The project uses 200 selected reviews from five complete date-window collections. The notebook includes the background, research questions, methods, analysis code, provisional findings, discussion, conclusion, and references.
+This study asks what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how review language varies across five points in the game's development. The study includes only negative Steam recommendations written in English, not positive reviews. It uses 200 selected reviews from five date-window collections. The notebook includes the background, research questions, methods, analysis code, provisional findings, discussion, conclusion, and references.
 
 **Current status:** Data collection and sampling are complete. The 200-review first-pass coding is **provisional**; independent human review is underway. The figures should not yet be treated as final validated findings.
 
@@ -13,7 +13,13 @@ This study asks what players criticize in negative Steam reviews of *Sid Meier's
 
 Steam's official [review API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) returned **3,191 negative, English-labeled reviews** across the selected windows (2017, 2018, 2019, 2020, 2026). After verifying each period's retrieval count, the project selected **40 reviews and 10 reserves per period** with fixed random seeds. Five unusable comments were replaced from the reserve lists, leaving 200 selected texts.
 
-The public [study table](data/study_sample_200.csv) contains one row per selected review: pseudonymous ID, period, review/edit dates, playtime, later review-account metadata, and first-pass feedback and topic labels. The **six-family** issue labels are approximate mappings from the original first-pass tags; they are not yet verified thematic codes. [Coding guide](CODEBOOK.md).
+The public [study table](data/study_sample_200.csv) is a supporting dataset, not the main report. It contains one row per selected review: pseudonymous ID, period, review/edit dates, playtime, later review-account metadata, and first-pass feedback and topic labels. The **six-family** issue labels are approximate mappings from the original first-pass tags; they are not yet verified thematic codes. [Coding guide](CODEBOOK.md).
+
+The public CSV can be downloaded directly from GitHub. The original review texts can be collected through the Steam API using the scripts below, although live results may differ from the original snapshot.
+
+## How the reviews are coded
+
+The first-pass labels come from AI-assisted reading of each review's text and context, not a keyword filter. F0 means general dissatisfaction, F1 identifies a problem, F2 requests an improvement, and F3 proposes a concrete remedy. Each review receives one F level and can receive multiple issue labels. I am independently checking a 40-review subset against these initial labels. The separate literal search for references to *Civilization V* is only a screening step, not a thematic classification.
 
 | File | Use |
 |---|---|
