@@ -1,0 +1,58 @@
+{
+  "retrieved_at_utc": "2026-12-02T11:20:04.206704+00:00",
+  "source": "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/",
+  "collection_scope": "Same five date windows, negative English-labelled Steam-purchase reviews",
+  "rows": 3190,
+  "periods": {
+    "base_2017": {
+      "total_matching_at_retrieval": 811,
+      "retrieved_unique_ids": 811,
+      "pages": 9
+    },
+    "rise_fall_2018": {
+      "total_matching_at_retrieval": 763,
+      "retrieved_unique_ids": 763,
+      "pages": 8
+    },
+    "gathering_2019": {
+      "total_matching_at_retrieval": 452,
+      "retrieved_unique_ids": 452,
+      "pages": 5
+    },
+    "frontier_2020": {
+      "total_matching_at_retrieval": 870,
+      "retrieved_unique_ids": 870,
+      "pages": 9
+    },
+    "recent_2026": {
+      "total_matching_at_retrieval": 294,
+      "retrieved_unique_ids": 294,
+      "pages": 3
+    }
+  },
+  "field_nonblank_counts": {
+    "review_created_utc_now": 3190,
+    "review_updated_utc_now": 3190,
+    "author_num_reviews_current": 3190,
+    "author_playtime_at_review_hours": 3189,
+    "author_playtime_forever_hours_current": 3190,
+    "author_playtime_last_two_weeks_hours_current": 3190,
+    "author_deck_playtime_at_review_hours": 20,
+    "author_last_played_utc_current": 3190,
+    "votes_up_current": 3190,
+    "votes_funny_current": 3190,
+    "weighted_vote_score_current": 3190,
+    "review_comment_count_current": 3190,
+    "received_for_free": 3190,
+    "refunded_current": 3190,
+    "developer_response_present": 3190,
+    "developer_response_utc": 0,
+    "primarily_steam_deck_at_review": 3190,
+    "written_during_early_access": 3190,
+    "steam_purchase": 3190
+  },
+  "private_join_key": "review_id; only in encrypted archive",
+  "metadata_not_in_original_snapshot": true,
+  "interpretation": "Lifetime playtime, review count, helpful votes, last played and other activity fields reflect a new retrieval snapshot, NOT their values in the original review year",
+  "privacy": "No Steam IDs, names, profile links, avatar or device hardware are stored"
+}
