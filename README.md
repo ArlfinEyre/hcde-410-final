@@ -20,6 +20,16 @@ This repository contains the A4 preliminary proposal extended into the A5 final 
 
 Review IDs and bulk raw review text stay private and are not intended for public GitHub. The repository's MIT license applies to the project's original code and documentation, not Steam data or reviewers' comments.
 
+## December 2 update — Coding structure and reviewer context
+
+The [revised codebook](CODEBOOK_PILOT.md) now separates **feedback specificity (F0–F3)** from **six simplified issue families**, optional game-system focus, and **review framing** (such as *Civ V* comparisons or suggestions to wait for updates). The old AI code table was generated with an evolving taxonomy and is **not** a confirmed v2 classification. See the [schema revision audit](data/Coding_Schema_Revision_2026-12.md) and [candidate v2 crosswalk](data/ai_v2_issue_family_candidates.csv).
+
+A second official Steam API collection dated **Dec 2, 2026** captured non-identifying author/review metadata for **3,190** reviews in the same windows. The difference from November's 3,191 represents a changing source, not an error in the earlier count. All **200 selected review cases were matched**. Public fields (with pseudonymous IDs and date-level precision) are in [200-review context](data/reviewer_context_200_public.csv) and [availability report](data/reviewer_metadata_availability.json); the more detailed snapshot is [encrypted](data_encrypted/steam_reviewer_metadata_encrypted.json). Lifetime playtime, number of public reviews and helpful votes are values **at the new retrieval**, not at the original review date.
+
+**Human validation:** The researcher has written natural-language interpretations for 12 private worksheet cases (11 definite F levels and one F1~F2). Those remain private and unmodified. The private review workbook displays the original review text, exact created/edited timestamps, playtime at review and supplementary reviewer context, **without disclosing AI labels**. Three of the 11 definite ratings differ from the AI first pass; these are unresolved judgments, not a formal reliability result.
+
+A [literal Civ V reference screen](data/civ5_literal_reference_candidates_200.csv) provides exploratory candidate mentions but **does not** establish the extent of comparison framing or waiting-for-update concerns without manual text review. No full-v2 recoding or final validated analysis is claimed.
+
 ## Stage 4 — First-pass coding of 200 original reviews (Nov 26, 2026)
 
 **Status:** A **provisional AI-assisted content-coding pass** has been prepared for the 200 verified Steam review texts. This is **NOT human-confirmed analysis or a reliability result**. [Stage 4 methods and findings](data/Stage4_AI_First_Pass_Report.md) · [Anonymous 200-case codes](data/ai_first_pass_200_codes.csv) · [Runnable charts](analysis/Stage4_Descriptive_Charts.ipynb).
