@@ -44,7 +44,20 @@ python scripts/collect_stratified_200.py
 python scripts/collect_reviewer_context.py
 ```
 
-The scripts query the five periods and encrypt original texts and source identifiers. Authorized researchers with the separate private key can use [decrypt_archive.py](scripts/decrypt_archive.py) and [apply_screening.py](scripts/apply_screening.py) to reconstruct the original selected texts in the private data directory.
+Run these collection commands in a separate checkout: they write a new data snapshot. Reviews may have changed since November 26, 2026, so the new sample can differ from the original.
+
+## Access to the original 200 reviews
+
+The public analysis CSV contains the metadata and coding results. The exact review texts from November 26, 2026 are retained separately. For course assessment, the instructor can request the private 200-review CSV from the project author; this file uses project sample IDs and omits Steam account and source review IDs. It can be read in a spreadsheet without a decryption key. Public redistribution of the full texts is not currently part of the repository.
+
+For an authorized holder of the private archive key, the following commands recover the original selected reviews:
+
+```bash
+python scripts/decrypt_archive.py --input data_encrypted/steam_stratified_sample_encrypted.json --key /path/to/private_key.pem
+python scripts/apply_screening.py
+```
+
+The resulting file is `data_private/steam_screened_200_private.csv`. Keep it private; it includes source review IDs. The archive script checks the original file's SHA-256 hash. The screening script uses the 200 sample IDs in the public CSV to select the exact reviews.
 
 ## Interpretation and limitations
 
