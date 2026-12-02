@@ -7,7 +7,7 @@ HCDE 410 · Final project (A7) · Wangshu Gao
 
 This study asks what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how review language varies across five points in the game's development. The study includes only negative Steam recommendations written in English, not positive reviews. It uses 200 selected reviews from five date-window collections. The notebook includes the background, research questions, methods, analysis code, provisional findings, discussion, conclusion, and references.
 
-**Current status:** Data collection and sampling are complete. The 200-review first-pass coding is **provisional**; independent human review is underway. The figures should not yet be treated as final validated findings.
+**Current status:** Data collection and sampling are complete. The 200-review first-pass coding is **provisional**; the coding guide is being refined using a small human-coded pilot. The figures should not yet be treated as final validated findings.
 
 ## Dataset
 
@@ -19,7 +19,7 @@ The public CSV can be downloaded directly from GitHub. The original review texts
 
 ## How the reviews are coded
 
-The first-pass labels come from AI-assisted reading of each review's text and context, not a keyword filter. F0 means general dissatisfaction, F1 identifies a problem, F2 requests an improvement, and F3 proposes a concrete remedy. Each review receives one F level and can receive multiple issue labels. I am independently checking a 40-review subset against these initial labels. The separate literal search for references to *Civilization V* is only a screening step, not a thematic classification.
+The first-pass labels come from AI-assisted reading of each review's text and context, not a keyword filter. F0 means general dissatisfaction, F1 identifies a problem, F2 requests an improvement, and F3 proposes a concrete remedy. Each review receives one F level and can receive multiple issue labels. I independently annotated 12 reviews during the pilot. After refining the coding guide, I will use AI to recode the full sample and independently check a small additional subset rather than manually recode every review. The separate literal search for references to *Civilization V* is only a screening step, not a thematic classification.
 
 | File | Use |
 |---|---|
@@ -56,7 +56,7 @@ These scripts use the API, query the five periods, and encrypt the text/ID recor
 
 The study samples only **negative, English-labeled Steam reviews**. The five strata have equal sample sizes rather than sample sizes proportional to the Steam review population. Reviews can be edited after posting, and dates do not establish DLC ownership or exposure to particular patches. Additional author statistics, such as lifetime *Civ VI* hours, were retrieved in December 2026 and should not be treated as historical values.
 
-The initial feedback-specificity results (F0 36, F1 130, F2 29, F3 5) come from an **AI-assisted first pass**. A separate private human review is partly complete. The Notebook identifies this distinction and documents AI assistance in its conclusion. History of earlier A4/A5 drafts and exploratory pilots is preserved in Git commits without cluttering the current report.
+The initial feedback-specificity results (F0 36, F1 130, F2 29, F3 5) come from an **AI-assisted first pass**. The human-coded pilot informs the revised guide; a separate small spot-check is planned. The full sample will remain AI-assisted, not individually human-verified. The Notebook identifies this distinction and documents AI assistance in its conclusion. History of earlier A4/A5 drafts and exploratory pilots is preserved in Git commits without cluttering the current report.
 
 ## Submission
 

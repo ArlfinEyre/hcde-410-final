@@ -49,13 +49,12 @@ Review-creation windows are sampling strata, not dates when players acquired DLC
 
 ## Review and validation procedure
 
-1. Preserve the **original review text privately** with its sample ID.
-2. Record the first-pass feedback level, issue families, supporting paraphrase and uncertain cases; never infer explicit requests that are not present.
-3. The student may independently provide **only an F level and a natural-language note**. Preserve these without rewriting them into fixed topic codes.
-4. Compare independent student judgments with the first-pass labels; discuss disagreements with the original text. This is a **human–AI comparison**, not two independent human coders.
-5. If claiming within-coder consistency, code a delayed, blinded subset separately and report its calculation. Do not substitute the human–AI comparison.
-6. Report family frequencies and specific gameplay systems separately; review counts may overlap across categories.
+1. Agree on the coding rules using the 12 human-annotated pilot reviews and discuss disagreements.
+2. Apply the agreed guide to all 200 original reviews with AI assistance. Record one F level, relevant issue tags, framing flags, and a short reason; flag uncertain cases.
+3. Independently code a small additional sample without seeing the AI labels. Compare the judgments, discuss disagreements, and correct the coding rules and affected labels if needed.
 
-**Current status:** The 200-review first pass used an earlier, evolving set of topic tags. The six-family mapping in the public dataset is a **provisional crosswalk**, not a completed second review under this guide. Human verification is underway.
+Report the number of human-checked reviews and any remaining uncertainty. The full dataset is AI-assisted, not individually human-verified; the spot-check does not establish independent human inter-coder reliability.
+
+**Current status:** The first-pass labels and topic mappings remain provisional. The coding guide is being refined before the full recoding.
 
 Original review text, reviewer IDs and the student's private worksheet must not be committed publicly. The public dataset uses pseudonymous review IDs and paraphrased notes.
