@@ -1,0 +1,29 @@
+name: Validate A7 report
+on:
+  push:
+    paths:
+      - 'HCDE410_A4_Proposal.ipynb'
+      - 'README.md'
+      - 'CODEBOOK.md'
+      - 'requirements.txt'
+      - 'data/study_sample_200.csv'
+      - 'data/exclusions.csv'
+      - 'scripts/check_report.py'
+      - '.github/workflows/validate-report.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install analysis dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Check notebook, links and executable analysis
+        run: python scripts/check_report.py
