@@ -1,51 +1,54 @@
 #!/usr/bin/env python3
-"""Rebuild the selected 200 private original-text reviews from the preserved 250.
+"""Reconstruct the selected 200 original texts from the encrypted candidate archive.
 
-Inputs: a locally decrypted candidates CSV and public GitHub screening files.
-This script never pushes review text to GitHub or publishes reviewer IDs.
+Only works after decrypting the private 250-candidate CSV. Uses pseudonymous
+sample IDs from the published 200-row analysis table; no raw text is published.
 """
 import csv
 from collections import Counter
 from pathlib import Path
 
-PRIVATE = Path("data_private")
-DATA = Path("data")
-source = PRIVATE / "steam_200_plus_reserves_private.csv"
-list_file = DATA / "stratified_screened_200_ids.csv"
-if not source.exists():
-    raise SystemExit("Missing PRIVATE candidates CSV: decrypt steam_stratified_sample_encrypted.json first")
-with source.open(newline="", encoding="utf-8") as stream:
+private = Path("data_private")
+candidate_path = private / "steam_200_plus_reserves_private.csv"
+selection_path = Path("data/study_sample_200.csv")
+
+if not candidate_path.exists():
+    raise SystemExit("Decrypt data_encrypted/steam_stratified_sample_encrypted.json first.")
+
+with candidate_path.open(encoding="utf-8", newline="") as stream:
     candidates = list(csv.DictReader(stream))
-with list_file.open(newline="", encoding="utf-8") as stream:
+with selection_path.open(encoding="utf-8", newline="") as stream:
     selected = list(csv.DictReader(stream))
+
 by_id = {r["sample_id"]: r for r in candidates}
 if len(by_id) != len(candidates):
-    raise ValueError("Duplicate sample_id in candidates")
+    raise ValueError("Duplicate sample ID in private candidates.")
+
 rows = []
 for item in selected:
-    sid = item["sample_id"]
-    record = dict(by_id[sid])
+    record = dict(by_id[item["sample_id"]])
     if record["period"] != item["period"]:
-        raise ValueError("Period mismatch for " + sid)
+        raise ValueError("Period mismatch for " + item["sample_id"])
     record["final_selection"] = (
-        "reserve_replacement" if item["final_role"] == "reserve_replacement"
+        "reserve_replacement" if record["selection"] == "reserve"
         else "initial_primary"
     )
     rows.append(record)
-counts = Counter(r["period"] for r in rows)
-if len(rows) != 200 or len(set(r["review_id"] for r in rows)) != 200:
-    raise ValueError("Expected 200 unique reviews")
-if len(counts) != 5 or any(n != 40 for n in counts.values()):
-    raise ValueError("Expected 40 reviews in each of five periods")
-if any(not r["review"].strip() for r in rows):
-    raise ValueError("Unusable blank review in selected sample")
 
-output = PRIVATE / "steam_screened_200_private.csv"
-output.parent.mkdir(exist_ok=True)
+period_counts = Counter(row["period"] for row in rows)
+if len(rows) != 200 or len({row["review_id"] for row in rows}) != 200:
+    raise ValueError("Expected 200 distinct selected reviews.")
+if len(period_counts) != 5 or any(n != 40 for n in period_counts.values()):
+    raise ValueError("Expected 40 reviews in each period.")
+if any(not row["review"].strip() for row in rows):
+    raise ValueError("The selected sample contains an empty review.")
+
+output = private / "steam_screened_200_private.csv"
+output.parent.mkdir(parents=True, exist_ok=True)
 with output.open("w", newline="", encoding="utf-8") as stream:
-    writer = csv.DictWriter(stream, fieldnames=list(candidates[0]) + ["final_selection"])
+    fields = list(rows[0])
+    writer = csv.DictWriter(stream, fieldnames=fields)
     writer.writeheader()
     writer.writerows(rows)
 output.chmod(0o600)
-print("Verified 200 records (40 per period) available privately at", output)
-print("This program has NOT performed human F0–F3 coding.")
+print("Reconstructed 200 reviews at", output, "(not committed publicly)")
