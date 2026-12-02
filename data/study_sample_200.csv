@@ -1,0 +1,201 @@
+sample_id,period,review_created_utc,review_last_edited_utc,edited_after_creation,civ6_hours_at_review,civ6_total_hours_asof_2026_12,author_public_reviews_asof_2026_12,helpful_votes_asof_2026_12,refunded_asof_2026_12,ai_first_pass_F,ai_first_pass_issue_tags,candidate_v2_families,candidate_game_systems,literal_civ5_reference_candidate,ai_note_paraphrased,needs_human_verification
+CIV6_2017_001,base_2017,2017-05-03,2017-05-03,False,12.9,13.367,28,201,False,F1,game_ai_opponents ; game_diplomacy ; game_religion,G,AI_opponents;diplomacy_combat;other_game_mechanics,1,Repeated denunciations and religious warfare disrupt play,true
+CIV6_2017_002,base_2017,2017-03-19,2017-03-31,True,39.07,408.183,8,198,False,F2,game_ai_opponents ; game_balance ; game_diplomacy ; ui_onboarding ; game_city_management ; game_pacing_progression ; game_other,G;U,AI_opponents;balance_difficulty;cities_economy;diplomacy_combat;other_game_mechanics;pacing_progression,0,"Long critique of AI, district, and UI systems; calls for AI diplomacy changes; edited",true
+CIV6_2017_003,base_2017,2017-07-04,2017-07-04,False,12.63,520.75,1,1,False,F2,ui_onboarding,U,,0,Requests correcting simplified characters in Traditional Chinese localization,true
+CIV6_2017_004,base_2017,2017-05-09,2017-05-09,False,305.53,2947.817,31,3,False,F1,technical_performance,T,,1,End-turn crashes undermine long matches,true
+CIV6_2017_005,base_2017,2017-06-20,2017-06-20,False,58.4,1856.25,1,3,False,F1,game_balance ; game_city_management ; game_pacing_progression,G,balance_difficulty;cities_economy;pacing_progression,1,Excessive micromanagement and difficulty bonuses stall expansion,true
+CIV6_2017_006,base_2017,2017-06-26,2017-06-26,False,61.22,104.417,3,6,False,F2,game_ai_opponents ; game_diplomacy ; game_other,G,AI_opponents;diplomacy_combat;other_game_mechanics,1,AI diplomacy irrational; wishes World Congress-like depth,true
+CIV6_2017_007,base_2017,2017-06-01,2017-06-01,False,60.23,1724.533,1,3,False,F2,game_city_management ; game_combat_units ; game_balance ; visual_style ; ui_onboarding ; game_other,G;U,balance_difficulty;cities_economy;diplomacy_combat;other_game_mechanics,1,"Requests better controls for builders, roads, units and hidden resources",true
+CIV6_2017_008,base_2017,2017-05-29,2017-05-29,False,8.97,11.933,3,3,False,F1,game_city_management ; visual_style ; game_pacing_progression ; game_map_generation,G;U,cities_economy;other_game_mechanics;pacing_progression,1,Unpredictable map and growth mechanics make play tedious,true
+CIV6_2017_009,base_2017,2017-07-08,2017-07-08,False,5.08,6.75,63,0,False,F1,game_balance ; game_combat_units,G,balance_difficulty;diplomacy_combat,0,Early barbarian rush before player can produce military unit,true
+CIV6_2017_010,base_2017,2017-07-30,2017-07-30,False,108.75,214.35,1,1,False,F2,game_ai_opponents ; ui_onboarding ; technical_performance ; dlc_pricing,C;G;T;U,AI_opponents,0,"Explicit demand to fix AI, UI and bugs before selling DLC",true
+CIV6_2017_011,base_2017,2017-03-29,2017-03-29,False,69.27,346.567,39,122,False,F3,game_ai_opponents ; game_diplomacy ; ui_onboarding ; game_balance,G;U,AI_opponents;balance_difficulty;diplomacy_combat,0,AI cheats and interruptions; proposes option to mute leaders,true
+CIV6_2017_012,base_2017,2017-04-23,2018-01-30,True,76.7,312.35,40,9,False,F1,visual_style ; game_other ; game_pacing_progression,G;U,other_game_mechanics;pacing_progression,0,Simplified mechanics and cartoon look compared with Civ V,true
+CIV6_2017_013,base_2017,2017-06-29,2017-06-29,False,8.12,44.117,7,3,False,F2,game_ai_opponents ; game_balance ; game_diplomacy ; game_city_management ; update_mods,G;T,AI_opponents;balance_difficulty;cities_economy;diplomacy_combat,1,Requests fixing/tuning unbalanced AI and gameplay,true
+CIV6_2017_014,base_2017,2017-05-30,2017-05-30,False,46.97,165.283,5,2,False,F2,game_city_management ; game_diplomacy ; game_combat_units ; game_balance ; game_other,G,balance_difficulty;cities_economy;diplomacy_combat;other_game_mechanics,1,"Detailed district, resource, diplomacy, road and unit criticisms; calls for foundational redesign",true
+CIV6_2017_015,base_2017,2017-06-24,2017-06-24,False,3.55,107.1,14,7,False,F0,general_comparison,,,1,Generic disappointment versus Civ V,true
+CIV6_2017_016,base_2017,2017-03-28,2017-03-28,False,84.72,272.75,6,6,False,F1,dlc_pricing,C,,0,Claims deluxe edition costs more in Brazil than expected,true
+CIV6_2017_017,base_2017,2017-07-06,2017-07-06,False,4.28,7.067,1,1,True,F1,dlc_pricing ; other,C;O,,1,High price and refund eligibility criticized,true
+CIV6_2017_018,base_2017,2017-07-27,2017-07-27,False,32.45,664.667,1,12,False,F1,game_city_management ; visual_style ; game_pacing_progression,G;U,cities_economy;pacing_progression,0,Overwhelming city micro-management and cartoony art,true
+CIV6_2017_019,base_2017,2017-06-14,2019-12-25,True,88.25,151.683,9,1,False,F1,game_ai_opponents ; game_city_management ; game_combat_units ; technical_performance ; update_mods,G;T,AI_opponents;cities_economy;diplomacy_combat,0,AI and mechanics complaints plus bugs after updates and Mac problems,true
+CIV6_2017_020,base_2017,2017-03-17,2019-07-02,True,64.08,132.4,24,4,False,F1,dlc_pricing ; game_other,C;G,other_game_mechanics,0,Season pass excludes later substantive gameplay DLC,true
+CIV6_2017_021,base_2017,2017-05-06,2017-05-06,False,0.3,2.383,9,7,True,F1,visual_style ; game_other,G;U,other_game_mechanics,1,Flashy visuals and limited gameplay depth,true
+CIV6_2017_022,base_2017,2017-03-22,2017-03-22,False,166.87,880.75,2,3,False,F1,game_ai_opponents ; game_diplomacy ; game_combat_units ; dlc_pricing,C;G,AI_opponents;diplomacy_combat,0,AI war declarations and poor deluxe edition value,true
+CIV6_2017_023,base_2017,2017-05-16,2017-05-16,False,57.38,2660.7,3,6,False,F1,ui_onboarding ; technical_performance ; game_pacing_progression ; game_religion,G;T;U,other_game_mechanics;pacing_progression,0,"Tedious religion, unintuitive interface, slow turn processing",true
+CIV6_2017_024,base_2017,2017-08-05,2017-08-05,False,93.42,948.717,33,1,False,F3,content_representation ; game_ai_opponents ; dlc_pricing,C;G;O,AI_opponents,1,Suggests a specific alternative German leader; price and AI concerns,true
+CIV6_2017_025,base_2017,2017-06-25,2017-06-25,False,2.17,53.017,11,3,False,F0,general_comparison,,,0,Simple preference for earlier Civ games,true
+CIV6_2017_026,base_2017,2017-05-28,2017-05-28,False,10.52,68.967,106,5,False,F0,general_comparison,,,1,No identifiable defect beyond Civ V comparison,true
+CIV6_2017_027,base_2017,2017-03-16,2017-03-16,False,41.6,122.55,19,18,False,F1,dlc_pricing,C,,0,Selling individual civilizations as paid content criticized,true
+CIV6_2017_028,base_2017,2017-05-21,2017-06-20,True,1.27,1.267,6,5,False,F1,visual_style ; ui_onboarding ; game_city_management ; game_other ; dlc_pricing,C;G;U,cities_economy;other_game_mechanics,1,"Unreadable tile graphics, district onboarding and pricing",true
+CIV6_2017_029,base_2017,2017-06-04,2017-06-04,True,4.27,4.267,3,2,False,F1,ui_onboarding ; technical_performance ; game_ai_opponents ; visual_style ; game_pacing_progression,G;T;U,AI_opponents;pacing_progression,1,Detailed camera and keyboard-control regressions; some edited text,true
+CIV6_2017_030,base_2017,2017-03-18,2017-03-18,False,108.4,2984.733,3,2,False,F3,game_ai_opponents ; dlc_pricing,C;G,AI_opponents,1,Suggests lower DLC prices or a single consolidated pack,true
+CIV6_2017_031,base_2017,2017-07-31,2019-10-14,True,13.17,270.633,129,4,False,F1,game_ai_opponents ; game_other,G,AI_opponents;other_game_mechanics,0,Criticizes AI and civic system,true
+CIV6_2017_032,base_2017,2017-05-14,2017-05-14,True,2.15,18.95,8,2,False,F1,game_balance ; game_pacing_progression ; game_city_management ; game_combat_units,G,balance_difficulty;cities_economy;diplomacy_combat;pacing_progression,0,Research and build speed mismatched; barbarians too strong,true
+CIV6_2017_033,base_2017,2017-06-14,2017-06-14,True,38.93,91.717,5,0,False,F2,game_ai_opponents ; game_balance ; game_diplomacy ; game_city_management ; visual_style,G;U,AI_opponents;balance_difficulty;cities_economy;diplomacy_combat,1,Requests fixes to difficulty and aggressive AI,true
+CIV6_2017_034,base_2017,2017-08-14,2017-12-13,True,6.72,6.717,14,3,False,F2,game_ai_opponents ; game_diplomacy ; game_city_management ; game_other ; ui_onboarding ; update_mods ; dlc_pricing,C;G;T;U,AI_opponents;cities_economy;diplomacy_combat;other_game_mechanics,1,Requests developers address severe design flaws instead of DLC; edited,true
+CIV6_2017_035,base_2017,2017-03-07,2017-03-07,True,25.23,29.367,34,3,False,F1,game_ai_opponents ; game_diplomacy ; game_other ; ui_onboarding ; visual_style,G;U,AI_opponents;diplomacy_combat;other_game_mechanics,1,"AI stagnates, diplomacy one-dimensional, map hard to read",true
+CIV6_2017_036,base_2017,2017-05-05,2017-05-05,False,0.15,0.15,1,1,False,F1,technical_performance,T,,0,Game fails to launch despite capable laptop,true
+CIV6_2017_037,base_2017,2017-03-28,2017-03-28,False,1.27,5.533,4,4,False,F0,no_identifiable_issue,,,0,Regrets purchase without identifiable problem,true
+CIV6_2017_038,base_2017,2017-08-27,2017-08-27,False,195.0,1170.617,29,4,False,F0,no_identifiable_issue,,,0,Only describes general disappointment,true
+CIV6_2017_039,base_2017,2017-03-22,2017-03-22,False,279.18,1577.0,2,2,False,F2,game_ai_opponents ; game_other,G,AI_opponents;other_game_mechanics,0,Requests developers focus on AI and player feedback,true
+CIV6_2017_040,base_2017,2017-03-28,2017-03-28,True,71.0,269.683,36,2,False,F1,dlc_pricing ; game_ai_opponents ; game_pacing_progression ; ui_onboarding ; game_diplomacy,C;G;U,AI_opponents;diplomacy_combat;pacing_progression,0,"Bad deluxe DLC value plus AI, waiting, UI and diplomacy",true
+CIV6_2018_001,rise_fall_2018,2018-04-02,2018-04-02,False,9.6,9.6,9,2,False,F1,dlc_pricing,C,,0,Earlier core content sold again as paid DLC,true
+CIV6_2018_002,rise_fall_2018,2018-07-20,2019-05-17,True,409.82,1024.95,13,2,False,F1,game_ai_opponents ; game_pacing_progression ; dlc_pricing ; game_religion,C;G,AI_opponents;other_game_mechanics;pacing_progression,0,"AI, game pacing, religion mechanics and expansion prices",true
+CIV6_2018_003,rise_fall_2018,2018-03-18,2023-02-13,True,166.85,593.9,69,0,False,F1,game_ai_opponents ; game_balance ; technical_performance ; dlc_pricing,C;G;T,AI_opponents;balance_difficulty,0,"Edited review criticizes AI, performance, balance and DLC",true
+CIV6_2018_004,rise_fall_2018,2018-05-23,2018-09-13,True,142.82,400.467,1,3,False,F2,technical_performance,T,,1,Explicit request to fix reproducible turn crashes,true
+CIV6_2018_005,rise_fall_2018,2018-05-29,2018-05-29,False,10.28,13.817,58,1,False,F0,general_comparison,,,1,General disinterest compared with Civ V,true
+CIV6_2018_006,rise_fall_2018,2018-07-14,2018-07-14,False,31.35,31.667,42,2,False,F1,privacy_terms,P,,0,Names RedShell tracking as concern,true
+CIV6_2018_007,rise_fall_2018,2018-07-15,2018-07-15,False,113.08,154.95,51,9,False,F2,privacy_terms,P,,0,Calls for removal of RedShell tracking software,true
+CIV6_2018_008,rise_fall_2018,2018-06-20,2020-02-15,True,236.7,267.017,10,2,False,F1,privacy_terms,P,,0,Disputes privacy terms and tracking policy,true
+CIV6_2018_009,rise_fall_2018,2018-03-13,2018-03-13,False,0.82,0.833,9,4,False,F1,visual_style ; technical_performance ; game_other ; dlc_pricing,C;G;T;U,other_game_mechanics,1,"Cartoony style, shallow play, crashes and poor value",true
+CIV6_2018_010,rise_fall_2018,2018-03-27,2018-03-27,False,22.12,2233.4,4,9,False,F1,visual_style ; game_other,G;U,other_game_mechanics,0,Art direction and stripped-down mechanics criticized,true
+CIV6_2018_011,rise_fall_2018,2018-06-19,2023-10-07,True,75.9,317.117,94,0,False,F0,no_identifiable_issue,,,0,No specific feature criticized,true
+CIV6_2018_012,rise_fall_2018,2018-07-01,2018-07-01,False,29.08,149.3,2,0,False,F1,game_map_generation,G,other_game_mechanics,0,Map generation repeatedly produces similar layouts,true
+CIV6_2018_013,rise_fall_2018,2018-08-15,2018-08-15,False,0.35,21.1,21,3,False,F0,general_comparison,,,0,Calls mechanics bad but names no specific defect,true
+CIV6_2018_014,rise_fall_2018,2018-03-20,2018-03-20,False,63.3,120.617,15,5,False,F1,game_ai_opponents ; game_diplomacy ; visual_style ; game_other,G;U,AI_opponents;diplomacy_combat;other_game_mechanics,1,Irrational diplomacy and cartoon character design,true
+CIV6_2018_015,rise_fall_2018,2018-06-21,2018-06-21,True,46.68,46.683,6,123,False,F1,privacy_terms,P,,0,Objects to perceived spyware,true
+CIV6_2018_016,rise_fall_2018,2018-06-02,2018-06-02,False,154.97,394.433,40,16,False,F1,dlc_pricing ; privacy_terms,C;P,,0,Underwhelming expansion and claimed data harvesting,true
+CIV6_2018_017,rise_fall_2018,2018-03-11,2018-03-11,False,32.32,98.317,42,2,False,F1,game_ai_opponents,G,AI_opponents,0,Computer AI inferior to earlier games,true
+CIV6_2018_018,rise_fall_2018,2018-07-05,2018-07-05,False,36.53,98.15,1,4,False,F1,visual_style ; game_pacing_progression ; game_other,G;U,other_game_mechanics;pacing_progression,1,Too many mechanics and disliked art direction,true
+CIV6_2018_019,rise_fall_2018,2018-05-07,2018-05-07,False,136.77,203.233,1,3,False,F1,ui_onboarding ; game_other ; game_city_management,G;U,cities_economy;other_game_mechanics,1,Cannot customize trade routes or name cities as before,true
+CIV6_2018_020,rise_fall_2018,2018-07-11,2018-07-11,False,60.78,185.783,5,9,False,F2,privacy_terms ; other,O;P,,0,Requests refund over perceived tracking,true
+CIV6_2018_021,rise_fall_2018,2018-06-29,2018-06-29,False,4.27,4.267,1,1,False,F0,general_comparison,,,1,General downgrade and refund without specific issue,true
+CIV6_2018_022,rise_fall_2018,2018-06-25,2018-06-25,True,0.62,60.317,2,8,False,F2,multiplayer_online ; technical_performance ; privacy_terms,P;T,,1,Calls for cross-platform multiplayer and criticizes tracking,true
+CIV6_2018_023,rise_fall_2018,2018-03-13,2018-03-13,False,405.05,1620.717,12,1,False,F1,game_balance ; game_map_generation,G,balance_difficulty;other_game_mechanics,1,Repeated nearby AI spawns regardless of setup settings,true
+CIV6_2018_024,rise_fall_2018,2018-03-11,2019-12-01,True,1.07,22.867,10,1,False,F2,game_balance ; game_other ; dlc_pricing,C;G,balance_difficulty;other_game_mechanics,1,States easy difficulty should actually be easy,true
+CIV6_2018_025,rise_fall_2018,2018-07-01,2023-11-24,True,64.07,530.767,7,8,False,F1,privacy_terms,P,,0,Alleges RedShell spyware; later edit becomes positive,true
+CIV6_2018_026,rise_fall_2018,2018-08-01,2018-08-01,False,9.55,12.733,3,5,False,F2,dlc_pricing,C,,1,Says deluxe purchasers deserve additional included content,true
+CIV6_2018_027,rise_fall_2018,2018-07-02,2018-07-02,False,5.97,5.967,57,10,False,F1,privacy_terms,P,,0,Objects to spyware installation,true
+CIV6_2018_028,rise_fall_2018,2018-03-16,2018-03-16,False,78.85,3172.55,2,0,False,F2,technical_performance ; other,O;T,,1,Bugs and lack of support; explicitly seeks satisfactory response,true
+CIV6_2018_029,rise_fall_2018,2018-08-18,2018-08-18,False,8.42,10.2,8,6,False,F1,game_pacing_progression ; dlc_pricing ; other,C;G;O,pacing_progression,0,Slow progression and unfair refund window,true
+CIV6_2018_030,rise_fall_2018,2018-07-04,2018-07-04,False,123.12,811.167,9,11,False,F2,privacy_terms ; dlc_pricing,C;P,,0,Wants publisher to address spyware before recommending,true
+CIV6_2018_031,rise_fall_2018,2018-06-30,2018-06-30,False,12.12,15.8,2,8,False,F1,privacy_terms,P,,0,Spyware objection,true
+CIV6_2018_032,rise_fall_2018,2018-07-22,2018-07-22,False,12.33,34.583,48,4,False,F1,privacy_terms,P,,0,Data collection practices criticized,true
+CIV6_2018_033,rise_fall_2018,2018-06-20,2018-06-20,False,7.45,63.583,6,5,False,F1,privacy_terms,P,,0,Identifies RedShell privacy controversy as sole complaint,true
+CIV6_2018_034,rise_fall_2018,2018-07-08,2018-07-08,False,186.13,1827.417,1,8,False,F2,privacy_terms,P,,0,Requests game improvements rather than tracking,true
+CIV6_2018_035,rise_fall_2018,2018-06-24,2021-02-22,True,67.53,190.95,39,9,False,F1,game_other ; game_pacing_progression ; game_ai_opponents,G,AI_opponents;other_game_mechanics;pacing_progression,1,Long edited review contrasts franchise depth and quality,true
+CIV6_2018_036,rise_fall_2018,2018-07-07,2018-07-07,False,116.93,414.533,19,2,False,F0,general_comparison,,,1,Generic preference for Civ V,true
+CIV6_2018_037,rise_fall_2018,2018-03-09,2024-04-02,True,81.77,455.1,20,6,False,F1,dlc_pricing,C,,0,Too much playable content locked behind DLC,true
+CIV6_2018_038,rise_fall_2018,2018-05-22,2018-05-22,True,108.37,112.383,5,7,False,F1,game_city_management ; game_other,G,cities_economy;other_game_mechanics,0,Unclear wonder completion / construction requirements,true
+CIV6_2018_039,rise_fall_2018,2018-06-23,2018-06-23,False,49.55,228.55,7,11,False,F1,privacy_terms,P,,0,Refuses game due to RedShell,true
+CIV6_2018_040,rise_fall_2018,2018-07-20,2021-08-16,True,93.77,211.133,38,0,False,F1,technical_performance,T,,0,Game crashes on launch,true
+CIV6_2019_001,gathering_2019,2019-03-10,2019-09-05,True,169.27,433.367,5,0,False,F1,technical_performance,T,,0,Repeated installation fails to make game run,true
+CIV6_2019_002,gathering_2019,2019-04-23,2021-01-02,True,103.78,380.917,8,6,False,F1,privacy_terms,P,,0,Remains negative over tracking attempt,true
+CIV6_2019_003,gathering_2019,2019-03-16,2020-10-04,True,39.8,721.717,9,2,False,F1,dlc_pricing ; game_other,C;G,other_game_mechanics,1,DLC and game value unfavorable to predecessor,true
+CIV6_2019_004,gathering_2019,2019-07-04,2019-07-04,False,345.77,442.7,8,3,False,F1,dlc_pricing,C,,0,Expensive extra expansions despite deluxe purchase,true
+CIV6_2019_005,gathering_2019,2019-03-04,2021-08-17,True,29.4,31.85,7,4,False,F1,dlc_pricing,C,,0,Overpriced product without specific design defect,true
+CIV6_2019_006,gathering_2019,2019-05-19,2019-05-19,False,62.35,752.717,7,2,False,F1,game_ai_opponents,G,AI_opponents,0,AI opponents incompetent,true
+CIV6_2019_007,gathering_2019,2019-03-25,2019-03-25,True,125.52,406.383,14,3,False,F1,privacy_terms,P,,0,Objects to EULA privacy terms,true
+CIV6_2019_008,gathering_2019,2019-06-30,2019-06-30,False,31.32,98.317,11,2,False,F0,no_identifiable_issue,,,0,Only generic insult,true
+CIV6_2019_009,gathering_2019,2019-03-19,2019-11-10,True,51.22,83.2,112,6,False,F1,privacy_terms,P,,0,Retains negative recommendation over tracking history,true
+CIV6_2019_010,gathering_2019,2019-06-29,2019-06-29,False,0.38,28.833,7,0,False,F0,general_comparison,,,1,Only recommends previous game,true
+CIV6_2019_011,gathering_2019,2019-07-10,2019-07-10,False,16.92,199.55,12,1,False,F1,ui_onboarding,U,,0,No native WASD keyboard support,true
+CIV6_2019_012,gathering_2019,2019-05-17,2019-05-17,False,0.38,0.383,2,1,False,F1,technical_performance,T,,0,Cannot load game and considers refund,true
+CIV6_2019_013,gathering_2019,2019-07-31,2021-05-30,True,34.18,87.283,25,0,False,F0,no_identifiable_issue,,,0,Unplayable without specified reason,true
+CIV6_2019_014,gathering_2019,2019-03-06,2019-03-06,False,68.52,263.667,38,7,False,F1,privacy_terms,P,,0,Accuses game of background data collection,true
+CIV6_2019_015,gathering_2019,2019-07-23,2019-07-23,False,8.15,60.517,86,7,False,F2,privacy_terms,P,,0,Direct request to remove privacy provisions from game,true
+CIV6_2019_016,gathering_2019,2019-06-19,2019-06-19,False,237.1,426.1,26,0,False,F1,dlc_pricing,C,,0,High price for years-old game and DLC,true
+CIV6_2019_017,gathering_2019,2019-03-16,2019-03-16,False,7.47,9.383,58,1,False,F2,game_pacing_progression ; game_other ; ui_onboarding,G;U,other_game_mechanics;pacing_progression,1,Requests more focus on overall strategic decisions and less micro-management,true
+CIV6_2019_018,gathering_2019,2019-05-31,2019-05-31,False,43.1,254.583,4,1,False,F1,dlc_pricing ; other,C;O,,1,Publisher practices and pricing criticized,true
+CIV6_2019_019,gathering_2019,2019-07-08,2019-07-08,False,139.25,148.267,3,3,False,F0,general_comparison,,,0,Only suggests playing previous Civ games,true
+CIV6_2019_020,gathering_2019,2019-06-30,2019-06-30,False,85.2,85.2,22,2,False,F0,general_comparison,,,1,Civ V comparison without specific problem,true
+CIV6_2019_021,gathering_2019,2019-06-23,2020-12-28,True,14.78,75.25,26,5,False,F1,dlc_pricing ; game_ai_opponents,C;G,AI_opponents,0,Monetization and unintelligent AI complained of,true
+CIV6_2019_022,gathering_2019,2019-07-07,2019-07-07,False,35.77,193.633,17,3,False,F3,dlc_pricing,C,,0,Proposes purchasing DLC bundles without removing owned base game,true
+CIV6_2019_023,gathering_2019,2019-04-09,2019-04-09,True,151.83,205.383,6,1,False,F2,update_mods ; dlc_pricing ; game_other ; ui_onboarding ; game_city_management ; game_combat_units,C;G;T;U,cities_economy;diplomacy_combat;other_game_mechanics,1,Enumerates missing or difficult features and asks future improvements,true
+CIV6_2019_024,gathering_2019,2019-03-11,2019-03-11,False,26.98,62.6,6,1,False,F2,game_map_generation,G,other_game_mechanics,0,Direct request to update world builder,true
+CIV6_2019_025,gathering_2019,2019-03-13,2019-03-13,False,87.82,366.133,24,0,False,F1,dlc_pricing,C,,0,DLC cost nearly equals base-game price,true
+CIV6_2019_026,gathering_2019,2019-03-07,2019-03-07,False,5.15,15.017,15,2,False,F1,dlc_pricing ; other,C;O,,0,Criticizes publisher and full-price value,true
+CIV6_2019_027,gathering_2019,2019-05-07,2019-05-07,False,181.33,328.8,2,22,False,F1,game_ai_opponents ; game_balance ; game_combat_units ; game_city_management,G,AI_opponents;balance_difficulty;cities_economy;diplomacy_combat,0,AI cheating difficulty and barbarian production pressure,true
+CIV6_2019_028,gathering_2019,2019-08-11,2020-09-15,True,57.72,127.433,5,3,False,F1,dlc_pricing,C,,0,Complains through loan joke about DLC expense,true
+CIV6_2019_029,gathering_2019,2019-07-24,2019-07-24,False,36.62,37.017,49,1,False,F1,visual_style ; game_other,G;U,other_game_mechanics,0,Outdated graphics and limited engagement,true
+CIV6_2019_030,gathering_2019,2019-08-07,2022-05-07,True,591.72,1016.833,7,0,False,F1,game_ai_opponents ; multiplayer_online,G;T,AI_opponents,0,Poor AI and online players leaving games early,true
+CIV6_2019_031,gathering_2019,2019-07-07,2019-07-07,False,61.43,121.717,3,2,False,F1,dlc_pricing,C,,0,Bundle purchase blocked for owners of base game,true
+CIV6_2019_032,gathering_2019,2019-04-09,2019-04-09,False,183.43,584.417,3,0,False,F3,multiplayer_online ; dlc_pricing,C;T,,0,Proposes ranking and leaver penalty for multiplayer,true
+CIV6_2019_033,gathering_2019,2019-04-16,2019-04-16,False,16.08,30.517,21,0,False,F1,dlc_pricing ; game_pacing_progression,C;G,pacing_progression,0,High price and rapidly dull play,true
+CIV6_2019_034,gathering_2019,2019-07-21,2019-07-21,False,10.07,10.067,15,6,False,F1,game_other ; ui_onboarding ; visual_style,G;U,other_game_mechanics,1,Overcomplicated mechanics and unreadable terrain graphics,true
+CIV6_2019_035,gathering_2019,2019-03-07,2019-03-07,False,10.17,20.833,2,2,False,F1,game_other,G,other_game_mechanics,1,Complexity and added mechanics criticized,true
+CIV6_2019_036,gathering_2019,2019-05-08,2019-05-08,False,0.78,35.0,5,3,False,F1,game_other ; game_pacing_progression,G,other_game_mechanics;pacing_progression,1,Complex systems and missing familiar features reduce enjoyment,true
+CIV6_2019_037,gathering_2019,2019-07-26,2019-07-26,False,13.02,13.017,2,3,False,F0,no_identifiable_issue,,,0,Generic lack of fun,true
+CIV6_2019_038,gathering_2019,2019-07-03,2019-07-03,False,9.2,9.2,54,0,True,F1,game_balance ; game_diplomacy ; game_ai_opponents ; game_other ; game_city_management,G,AI_opponents;balance_difficulty;cities_economy;diplomacy_combat;other_game_mechanics,1,"Detailed balance and warmonger, leader and loyalty mechanics",true
+CIV6_2019_039,gathering_2019,2019-03-23,2019-03-23,False,1771.02,2881.133,2,1,False,F1,game_combat_units ; game_map_generation,G,diplomacy_combat;other_game_mechanics,0,Starting locations too crowded even on spacious maps,true
+CIV6_2019_040,gathering_2019,2019-07-02,2019-07-02,False,256.98,620.767,5,2,False,F1,dlc_pricing,C,,0,High expansion prices despite playing more,true
+CIV6_2020_001,frontier_2020,2020-11-30,2020-11-30,False,18.5,322.75,2,0,False,F2,technical_performance,T,,0,Explicitly requests crash bug fix,true
+CIV6_2020_002,frontier_2020,2020-08-03,2020-08-03,False,370.98,400.05,2,0,False,F0,no_identifiable_issue,,,0,Ironic remark about addictive game without negative feature,true
+CIV6_2020_003,frontier_2020,2020-08-08,2020-08-08,False,7.68,18.483,17,1,False,F0,no_identifiable_issue,,,0,Only says boring,true
+CIV6_2020_004,frontier_2020,2020-06-30,2020-06-30,False,50.27,50.267,2,1,False,F0,no_identifiable_issue,,,0,Sense of missing something without named issue,true
+CIV6_2020_005,frontier_2020,2020-07-07,2020-07-07,False,276.0,281.65,36,1,False,F1,dlc_pricing ; game_pacing_progression ; game_ai_opponents ; visual_style ; update_mods ; game_other,C;G;T;U,AI_opponents;other_game_mechanics;pacing_progression,1,"Monetization, pacing, AI, art and modding criticized",true
+CIV6_2020_006,frontier_2020,2020-11-22,2020-11-22,False,114.93,114.933,21,1,False,F1,dlc_pricing,C,,1,Expensive DLC versus previous title bundle,true
+CIV6_2020_007,frontier_2020,2020-09-07,2020-10-14,True,71.72,111.85,19,2,False,F1,ui_onboarding ; game_other ; game_combat_units,G;U,diplomacy_combat;other_game_mechanics,0,Excessive launch audio and removed mechanics,true
+CIV6_2020_008,frontier_2020,2020-06-08,2020-06-08,False,337.18,339.1,1,1,False,F1,technical_performance ; multiplayer_online,T,,0,Mac and PC multiplayer versions out of sync,true
+CIV6_2020_009,frontier_2020,2020-07-02,2020-09-24,True,637.58,1242.867,1,0,False,F1,launcher ; update_mods ; technical_performance,P;T,,0,Launcher fails to work after update,true
+CIV6_2020_010,frontier_2020,2020-08-01,2020-08-01,False,291.75,821.933,1,1,False,F1,dlc_pricing,C,,0,Civilization content locked behind multiple paywalls,true
+CIV6_2020_011,frontier_2020,2020-08-01,2020-08-01,True,3.82,182.117,2,0,False,F1,ui_onboarding ; visual_style ; game_other,G;U,other_game_mechanics,1,"Interface, tiny text, poor tutorials, map visual conventions",true
+CIV6_2020_012,frontier_2020,2020-09-05,2020-09-05,False,3383.5,14229.2,6,1,False,F1,technical_performance,T,,0,Frequent crashes and lockups,true
+CIV6_2020_013,frontier_2020,2020-11-25,2020-11-25,False,30.53,273.9,26,0,False,F1,game_balance ; game_ai_opponents ; game_combat_units,G,AI_opponents;balance_difficulty;diplomacy_combat,0,Difficulty bonuses and military unit production seem unfair,true
+CIV6_2020_014,frontier_2020,2020-11-17,2020-11-18,True,44.65,151.6,94,0,False,F0,no_identifiable_issue,,,0,General emotional drop without identifiable cause,true
+CIV6_2020_015,frontier_2020,2020-07-26,2020-07-26,False,3.0,3.0,19,0,False,F0,general_comparison,,,0,Comparison to older Civilization games only,true
+CIV6_2020_016,frontier_2020,2020-08-12,2020-08-12,False,1815.62,3590.7,1,1,False,F1,technical_performance,T,,0,Windows hardware incompatibility and bad performance,true
+CIV6_2020_017,frontier_2020,2020-11-29,2020-11-29,False,25.67,51.083,3,0,False,F1,technical_performance,T,,0,Frequent crashes on macOS,true
+CIV6_2020_018,frontier_2020,2020-08-26,2025-01-14,True,313.43,366.483,3,0,False,F1,ui_onboarding ; dlc_pricing ; game_other,C;G;U,other_game_mechanics,0,"Broken editor, microtransactions and franchise direction",true
+CIV6_2020_019,frontier_2020,2020-06-23,2020-06-23,False,120.28,390.433,14,0,False,F0,no_identifiable_issue,,,0,Only generic dislike,true
+CIV6_2020_020,frontier_2020,2020-08-01,2020-08-01,False,5.07,44.983,1,0,False,F2,technical_performance,T,,0,Direct request to fix hard crashes,true
+CIV6_2020_021,frontier_2020,2020-07-07,2022-07-13,True,5.32,469.95,30,0,False,F1,launcher ; technical_performance,P;T,,0,Unnecessary launcher prevents game starting,true
+CIV6_2020_022,frontier_2020,2020-06-25,2020-06-25,False,6.28,6.283,1,1,False,F0,no_identifiable_issue,,,0,Generic disappointment and refund regret,true
+CIV6_2020_023,frontier_2020,2020-09-02,2020-09-02,False,270.47,447.083,37,0,False,F1,game_balance ; game_other,G,balance_difficulty;other_game_mechanics,0,"Loyalty, era and disaster rules feel unfair on high difficulty",true
+CIV6_2020_024,frontier_2020,2020-07-29,2020-07-29,False,13.05,114.283,2,0,False,F2,technical_performance,T,,0,Requests functional Mac update before buying,true
+CIV6_2020_025,frontier_2020,2020-11-15,2020-11-15,False,489.78,563.4,58,0,False,F1,dlc_pricing,C,,0,Additional paid DLC after purchasing premium edition,true
+CIV6_2020_026,frontier_2020,2020-07-04,2020-07-04,False,0.18,1581.633,2,0,False,F1,game_other ; game_city_management ; game_pacing_progression ; game_map_generation,G,cities_economy;other_game_mechanics;pacing_progression,0,"Map spawn, volcanoes and city-building rules criticized",true
+CIV6_2020_027,frontier_2020,2020-06-15,2026-02-11,True,918.85,921.367,5,0,False,F2,technical_performance,T,,0,Asks developer to fix frequent crashes,true
+CIV6_2020_028,frontier_2020,2020-09-22,2020-09-22,False,39.03,69.25,3,0,False,F1,technical_performance,T,,0,Mac version broken for months,true
+CIV6_2020_029,frontier_2020,2020-06-03,2020-06-03,False,17.72,67.317,5,2,False,F1,game_city_management ; game_combat_units ; game_ai_opponents ; game_diplomacy ; technical_performance ; game_other,G;T,AI_opponents;cities_economy;diplomacy_combat;other_game_mechanics,1,"City placement, pathing, AI diplomacy and launch instability",true
+CIV6_2020_030,frontier_2020,2020-07-07,2020-07-07,False,350.37,491.983,3,0,False,F1,game_pacing_progression ; game_diplomacy ; game_ai_opponents ; game_balance,G,AI_opponents;balance_difficulty;diplomacy_combat;pacing_progression,0,Busywork and diplomacy/balance/AI issues reduce depth,true
+CIV6_2020_031,frontier_2020,2020-11-03,2020-11-03,False,368.13,816.233,2,1,False,F1,update_mods ; technical_performance,T,,0,Recent patch introduced recurring crashes,true
+CIV6_2020_032,frontier_2020,2020-10-26,2020-10-26,False,7.87,29.983,1,0,False,F1,technical_performance,T,,0,Mac graphics crashes after many turns,true
+CIV6_2020_033,frontier_2020,2020-08-11,2022-04-30,True,375.68,933.15,42,1,False,F0,no_identifiable_issue,,,0,Simply says game broken without specific failure,true
+CIV6_2020_034,frontier_2020,2020-08-29,2020-08-29,False,538.62,580.133,10,0,False,F1,game_diplomacy ; game_city_management ; game_other ; game_ai_opponents,G,AI_opponents;cities_economy;diplomacy_combat;other_game_mechanics,0,AI leader diplomacy and road/builder mechanics criticized,true
+CIV6_2020_035,frontier_2020,2020-10-30,2020-10-30,False,389.53,448.417,17,1,False,F1,update_mods ; technical_performance ; multiplayer_online,T,,0,Frontier updates correlated with multiplayer crashes,true
+CIV6_2020_036,frontier_2020,2020-11-21,2021-02-07,True,811.48,6011.2,3,0,False,F2,technical_performance ; update_mods,T,,0,Requests developer not sell unsupported Mac build,true
+CIV6_2020_037,frontier_2020,2020-11-23,2020-11-23,False,347.08,1356.9,4,0,False,F1,game_diplomacy ; game_balance ; game_combat_units ; game_pacing_progression,G,balance_difficulty;diplomacy_combat;pacing_progression,0,"Warmonger penalties, nuke balance and combat pacing",true
+CIV6_2020_038,frontier_2020,2020-08-10,2020-08-10,False,8.35,21.6,25,4,False,F1,game_pacing_progression,G,pacing_progression,0,Tedious waiting rather than meaningful decisions,true
+CIV6_2020_039,frontier_2020,2020-07-09,2020-07-09,False,3.7,409.567,5,0,False,F1,ui_onboarding,U,,0,Bad 4K scaling / interface,true
+CIV6_2020_041,frontier_2020,2020-10-10,2020-10-10,False,16.7,39.3,1,2,False,F2,technical_performance,T,,0,Requires fixing repeat Mac crashes before returning,true
+CIV6_2026_001,recent_2026,2026-10-25,2026-10-25,False,18.45,19.65,287,0,False,F1,game_other ; game_pacing_progression,G,other_game_mechanics;pacing_progression,0,Late-game partisan espionage overwhelms defenses,true
+CIV6_2026_002,recent_2026,2026-05-08,2026-05-08,False,3.77,20.0,12,0,False,F1,technical_performance,T,,0,Often crashes at startup,true
+CIV6_2026_003,recent_2026,2026-09-19,2026-09-19,False,3.12,3.117,8,0,False,F0,general_comparison,,,0,Only compared unfavorably with Civ IV,true
+CIV6_2026_004,recent_2026,2026-06-12,2026-06-12,False,1040.77,1050.133,1,0,False,F1,game_balance,G,balance_difficulty,0,AI receives unjustified additional advantages,true
+CIV6_2026_005,recent_2026,2026-08-23,2026-08-23,False,27.73,27.733,116,48,False,F1,dlc_pricing ; game_other,C;G,other_game_mechanics,0,Repeated purchases and DLC monetization reduce value,true
+CIV6_2026_006,recent_2026,2026-08-11,2026-08-11,False,135.67,156.483,1,1,False,F1,technical_performance,T,,0,Mac crash and lack of support,true
+CIV6_2026_007,recent_2026,2026-10-03,2026-10-03,False,119.88,120.383,3,2,False,F0,general_comparison,,,1,Only prefers Civ V,true
+CIV6_2026_008,recent_2026,2026-08-31,2026-08-31,False,9.48,9.483,52,2,False,F1,game_pacing_progression,G,pacing_progression,0,Gameplay feels laborious versus previous entries,true
+CIV6_2026_009,recent_2026,2026-06-08,2026-06-08,False,4.48,14.783,5,0,False,F1,privacy_terms,P,,0,Rejects privacy terms due to perceived data collection,true
+CIV6_2026_012,recent_2026,2026-09-14,2026-09-14,False,5827.9,5963.05,1,0,False,F1,game_ai_opponents,G,AI_opponents,0,AI makes irrational decisions,true
+CIV6_2026_013,recent_2026,2026-05-30,2026-05-30,False,231.83,262.267,12,0,False,F0,no_identifiable_issue,,,0,Generic profanity only,true
+CIV6_2026_014,recent_2026,2026-08-19,2026-08-19,False,26.25,28.867,169,0,False,F1,technical_performance,T,,0,Game no longer launches despite troubleshooting,true
+CIV6_2026_015,recent_2026,2026-08-27,2026-08-27,False,14.87,14.867,20,1,False,F1,ui_onboarding ; game_city_management ; game_combat_units ; game_other ; game_balance,G;U,balance_difficulty;cities_economy;diplomacy_combat;other_game_mechanics,0,Tutorial and UI fail to explain game rules and conditions,true
+CIV6_2026_016,recent_2026,2026-05-01,2026-05-01,False,24.5,32.383,6,1,False,F1,game_pacing_progression ; ui_onboarding ; game_balance ; game_city_management,G;U,balance_difficulty;cities_economy;pacing_progression,0,Production/research timing and objectives hard to understand,true
+CIV6_2026_017,recent_2026,2026-07-27,2026-07-27,False,941.82,1229.767,2,0,False,F1,technical_performance,T,,0,Crashes after variable periods,true
+CIV6_2026_018,recent_2026,2026-06-27,2026-06-27,False,44.45,44.45,4,3,False,F0,general_comparison,,,1,Generic comparison with Civ V and VII,true
+CIV6_2026_019,recent_2026,2026-05-14,2026-05-14,False,77.75,78.133,12,2,False,F1,technical_performance ; multiplayer_online,T,,0,Optimization and repeated multiplayer desync,true
+CIV6_2026_020,recent_2026,2026-06-29,2026-06-29,False,48.0,48.417,2,0,False,F1,technical_performance,T,,0,MacBook cannot run the game after installation,true
+CIV6_2026_021,recent_2026,2026-06-07,2026-06-07,False,1514.25,1899.033,17,0,False,F1,game_balance,G,balance_difficulty,0,Unfair AI production and resource bonuses,true
+CIV6_2026_022,recent_2026,2026-10-11,2026-10-11,False,233.18,233.183,84,0,False,F1,technical_performance,T,,0,Game fails to function at all,true
+CIV6_2026_023,recent_2026,2026-09-12,2026-09-12,False,21.05,22.2,9,0,False,F1,technical_performance,T,,0,Crash within minutes of load,true
+CIV6_2026_024,recent_2026,2026-08-22,2026-08-22,False,426.15,2110.983,1,0,False,F1,ui_onboarding ; technical_performance,T;U,,1,Mis-click-prone UI and persistent bugs,true
+CIV6_2026_025,recent_2026,2026-07-28,2026-07-28,False,16164.1,16384.917,3,5,False,F0,no_identifiable_issue,,,0,Joking about excessive time spent,true
+CIV6_2026_026,recent_2026,2026-06-25,2026-06-25,False,12.87,12.867,33,0,False,F1,game_pacing_progression,G,pacing_progression,0,Game pace too slow,true
+CIV6_2026_027,recent_2026,2026-05-17,2026-05-17,False,18.4,18.4,79,0,False,F0,no_identifiable_issue,,,0,No identifiable issue beyond boredom and value,true
+CIV6_2026_028,recent_2026,2026-08-17,2026-08-17,False,27.0,27.0,32,0,False,F1,game_pacing_progression ; game_ai_opponents ; game_other,G,AI_opponents;other_game_mechanics;pacing_progression,0,Late-game stalemates and low engagement without war,true
+CIV6_2026_029,recent_2026,2026-10-10,2026-10-10,False,137.88,143.917,53,0,False,F0,no_identifiable_issue,,,0,Only no fun,true
+CIV6_2026_030,recent_2026,2026-05-31,2026-05-31,False,25.45,25.45,28,1,False,F1,privacy_terms,P,,0,Objects to government sharing in privacy terms,true
+CIV6_2026_031,recent_2026,2026-07-06,2026-07-06,False,131.0,131.0,12,0,False,F0,no_identifiable_issue,,,0,Multiplayer called bad without concrete issue,true
+CIV6_2026_032,recent_2026,2026-09-18,2026-09-18,False,233.48,301.083,30,0,False,F1,technical_performance,T,,0,Game repeatedly crashes,true
+CIV6_2026_034,recent_2026,2026-06-18,2026-06-18,False,88.67,88.667,6,0,False,F1,technical_performance,T,,0,Game cannot launch after earlier playthrough,true
+CIV6_2026_044,recent_2026,2026-10-25,2026-10-25,False,212.65,212.65,42,1,False,F1,game_pacing_progression ; game_other,G,other_game_mechanics;pacing_progression,0,Repeated micromanagement makes gameplay a poor fit,true
+CIV6_2026_036,recent_2026,2026-05-06,2026-05-06,False,4.78,6.567,2,0,False,F1,technical_performance,T,,0,Advertised Mac version does not function,true
+CIV6_2026_037,recent_2026,2026-07-30,2026-07-30,False,3.4,29.2,7,0,False,F0,no_identifiable_issue,,,0,Does not name game defect; simply says player performed badly,true
+CIV6_2026_038,recent_2026,2026-05-08,2026-05-08,False,3.25,3.25,6,1,False,F1,dlc_pricing,C,,0,Price described as excessive,true
+CIV6_2026_039,recent_2026,2026-10-28,2026-10-28,False,42.87,42.867,7,0,False,F0,general_comparison,,,1,Broad gameplay downgrade without mechanism,true
+CIV6_2026_040,recent_2026,2026-08-21,2026-08-21,False,32.1,37.667,71,0,False,F0,no_identifiable_issue,,,0,Generic negative multiplayer evaluation,true
+CIV6_2026_041,recent_2026,2026-08-18,2026-08-18,False,2394.4,2457.517,3,2,False,F1,multiplayer_online ; technical_performance,T,,0,Multiplayer servers fail before match can finish,true
+CIV6_2026_042,recent_2026,2026-10-01,2026-10-01,False,1.73,1.817,6,0,False,F0,general_comparison,,,1,General prior-title comparison without defect,true
+CIV6_2026_043,recent_2026,2026-08-12,2026-09-04,True,57.9,57.9,22,0,False,F1,game_ai_opponents ; game_balance ; game_diplomacy ; ui_onboarding ; technical_performance ; game_other,G;T;U,AI_opponents;balance_difficulty;diplomacy_combat;other_game_mechanics,0,"AI decisions, political pressure balance, trade usability and optimization",true
