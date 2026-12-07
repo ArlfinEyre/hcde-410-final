@@ -60,4 +60,4 @@ Use the 12 earlier annotations to refine the guide. Report the agreement and dis
 
 **Current status:** Revised guide prepared for the next coding pass. The existing 200 labels and topic mappings are still provisional and have not yet been recoded under this guide.
 
-Keep original review text and identifying review IDs private. The public dataset uses pseudonymous IDs, codes and short paraphrased reasons.
+Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.

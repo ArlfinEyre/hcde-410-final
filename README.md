@@ -11,7 +11,7 @@ This study examines what players criticize in negative Steam reviews of *Sid Mei
 
 I collected 3,191 reviews from the [Steam User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) across selected date windows in 2017, 2018, 2019, 2020 and 2026. I randomly selected 40 reviews and 10 reserves per period using fixed seeds. Five unsuitable reviews were replaced with reserves from the same period.
 
-The [public CSV](data/study_sample_200.csv) contains sample IDs, dates, playtime, reviewer metadata and first-round labels. Download it directly from GitHub. The original texts are stored in encrypted archives. The collection scripts can retrieve reviews from Steam again; live results may change.
+[**Download the 200-review dataset (CSV)**](data/study_sample_200.csv). It contains the review texts collected on November 26, 2026, project sample IDs, dates, playtime, reviewer metadata and first-round codes. Steam account IDs and source review IDs are omitted.
 
 ## How the reviews are coded
 
@@ -20,7 +20,7 @@ The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissat
 | File | Contents |
 |---|---|
 | [Main report notebook](HCDE410_A4_Proposal.ipynb) | Research report, analysis code and figures |
-| [Public study table](data/study_sample_200.csv) | Metadata and initial codes for 200 reviews |
+| [Public study table](data/study_sample_200.csv) | Original texts, metadata and initial codes for 200 reviews |
 | [Coding guide](CODEBOOK.md) | Category definitions, examples and checking procedure |
 | [Sampling manifest](data/stratified_collection_manifest.json) | Date windows, API filters, seeds and counts |
 | [Metadata availability](data/reviewer_metadata_availability.json) | December 2, 2026 collection; all 200 sampled records matched |
@@ -37,27 +37,18 @@ jupyter lab HCDE410_A4_Proposal.ipynb
 
 Run the notebook cells in order. The plots and counts use the public CSV and run offline.
 
-To repeat the data collection on a network-enabled machine:
+## Collect the source data
+
+The reviews come from Steam's [User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService), App ID 289070. The [sampling manifest](data/stratified_collection_manifest.json) records the five date windows, filters, counts and random seeds.
+
+To collect a fresh snapshot, run these commands from the repository root with internet access:
 
 ```bash
 python scripts/collect_stratified_200.py
 python scripts/collect_reviewer_context.py
 ```
 
-Run these collection commands in a separate checkout: they write a new data snapshot. Reviews may have changed since November 26, 2026, so the new sample can differ from the original.
-
-## Access to the original 200 reviews
-
-The public analysis CSV contains the metadata and coding results. The exact review texts from November 26, 2026 are retained separately. For course assessment, the instructor can request the private 200-review CSV from the project author; this file uses project sample IDs and omits Steam account and source review IDs. It can be read in a spreadsheet without a decryption key. Public redistribution of the full texts is not currently part of the repository.
-
-For an authorized holder of the private archive key, the following commands recover the original selected reviews:
-
-```bash
-python scripts/decrypt_archive.py --input data_encrypted/steam_stratified_sample_encrypted.json --key /path/to/private_key.pem
-python scripts/apply_screening.py
-```
-
-The resulting file is `data_private/steam_screened_200_private.csv`. Keep it private; it includes source review IDs. The archive script checks the original file's SHA-256 hash. The screening script uses the 200 sample IDs in the public CSV to select the exact reviews.
+The first script saves the full review collection and 200 primary plus 50 reserve candidates as CSV files in `data_private/`. The second saves a fresh metadata snapshot in the same directory. Source review IDs are used locally to match records. These files are excluded from Git. Live reviews can be edited, deleted or added, so a new collection may differ from the published sample. Use the published CSV for the exact 200 texts analyzed in this report.
 
 ## Interpretation and limitations
 
@@ -65,4 +56,4 @@ The results describe the selected English-language negative reviews. The equal-s
 
 ## License
 
-The [MIT license](LICENSE) covers original project code and documentation. The Steam review texts are third-party material. The public CSV contains pseudonymous IDs and paraphrases; the original records are stored in [encrypted archives](data_encrypted/).
+The [MIT license](LICENSE) covers original project code and documentation. The Steam review texts are third-party material. Review texts are included for research and course assessment; the project license does not cover them.
