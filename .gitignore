@@ -4,7 +4,7 @@ data_private/
 __pycache__/
 .ipynb_checkpoints/
 
-# Original review text, private researcher coding files, and blind human worksheets
+# Local source records, private researcher coding files, and blind human worksheets
 *private*.csv
 *PRIVATE*.csv
 *_PRIVATE.xlsx

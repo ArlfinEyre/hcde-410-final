@@ -38,6 +38,8 @@ csv_path = ROOT / "data/study_sample_200.csv"
 with csv_path.open(newline="", encoding="utf-8") as stream:
     rows = list(csv.DictReader(stream))
 assert len(rows) == 200
+assert all(r["review_text"].strip() for r in rows)
+assert not {"review_id", "steamid", "personaname", "profile_url"}.intersection(rows[0])
 assert len({r["sample_id"] for r in rows}) == 200
 periods = Counter(r["period"] for r in rows)
 assert len(periods) == 5 and all(n == 40 for n in periods.values())

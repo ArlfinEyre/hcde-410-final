@@ -51,7 +51,7 @@
     "written_during_early_access": 3190,
     "steam_purchase": 3190
   },
-  "private_join_key": "review_id; only in encrypted archive",
+  "private_join_key": "review_id; omitted from public dataset",
   "metadata_not_in_original_snapshot": true,
   "interpretation": "Lifetime playtime, review count, helpful votes, last played and other activity fields reflect a new retrieval snapshot, NOT their values in the original review year",
   "privacy": "No Steam IDs, names, profile links, avatar or device hardware are stored"

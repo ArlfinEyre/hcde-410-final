@@ -2,24 +2,17 @@
 """Collect nonidentifying reviewer/review metadata without re-sampling.
 
 This is a NEW time-stamped snapshot, not the November creation-time snapshot.
-Review IDs are encrypted for local joins; SteamID/profile fields are NEVER stored.
+Source review IDs are saved locally for matching; Steam account IDs and profile fields are omitted.
 """
-import base64
 import csv
-import gzip
-import hashlib
 import io
 import json
-import os
 import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
-from cryptography.hazmat.primitives import hashes, serialization
-from cryptography.hazmat.primitives.asymmetric import padding
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 SOURCE = "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/"
 PERIODS = {
@@ -29,11 +22,8 @@ PERIODS = {
     "frontier_2020": ("2020-06-01", "2020-11-30"),
     "recent_2026": ("2026-05-01", "2026-10-31"),
 }
-OUT = Path("data")
 PRIV = Path("data_private")
-CIPHER = Path("data_encrypted")
-for d in (OUT, PRIV, CIPHER):
-    d.mkdir(parents=True, exist_ok=True)
+PRIV.mkdir(parents=True, exist_ok=True)
 session = requests.Session()
 
 def ts(day, end=False):
@@ -140,20 +130,6 @@ writer.writeheader()
 writer.writerows(records)
 data=buf.getvalue().encode("utf-8")
 (PRIV/"review_metadata_full_private.csv").write_bytes(data)
-pub=serialization.load_pem_public_key(Path("scripts/steam_pilot_public_key.pem").read_bytes())
-key=os.urandom(32)
-nonce=os.urandom(12)
-encrypted=AESGCM(key).encrypt(nonce,gzip.compress(data,compresslevel=9),b"HCDE410_STEAM_PILOT_V1")
-wrapped=pub.encrypt(key,padding.OAEP(mgf=padding.MGF1(algorithm=hashes.SHA256()),algorithm=hashes.SHA256(),label=None))
-b64=lambda x:base64.b64encode(x).decode("ascii")
-archive={
-    "format":"HCDE410_STEAM_PILOT_V1",
-    "created_utc":collected,
-    "algorithm":"gzip + AES-256-GCM + RSA-OAEP-SHA256",
-    "encrypted_key_b64":b64(wrapped),"nonce_b64":b64(nonce),
-    "encrypted_data_b64":b64(encrypted),"sha256_raw_csv":hashlib.sha256(data).hexdigest(),
-}
-(CIPHER/"steam_reviewer_metadata_encrypted.json").write_text(json.dumps(archive,indent=2)+"\n",encoding="utf-8")
 availability={field:sum(str(r.get(field,""))!="" for r in records) for field in FIELDS if field not in ("review_id","period","retrieved_utc")}
 manifest={
     "retrieved_at_utc":collected,
@@ -162,10 +138,10 @@ manifest={
     "rows":len(records),
     "periods":matched,
     "field_nonblank_counts":availability,
-    "private_join_key":"review_id; only in encrypted archive",
+    "private_join_key":"review_id; local CSV only",
     "metadata_not_in_original_snapshot":True,
     "interpretation":"Lifetime playtime, review count, helpful votes, last played and other activity fields reflect a new retrieval snapshot, NOT their values in the original review year",
     "privacy":"No Steam IDs, names, profile links, avatar or device hardware are stored",
 }
-(OUT/"reviewer_metadata_availability.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
-print("Encrypted",len(records),"review metadata records. No identifying reviewer fields stored.")
+(PRIV/"reviewer_metadata_availability.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
+print("Saved",len(records),"metadata records in",PRIV)
