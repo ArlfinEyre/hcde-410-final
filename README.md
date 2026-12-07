@@ -9,7 +9,7 @@ This study examines what players criticize in negative Steam reviews of *Sid Mei
 
 ## Data
 
-I collected 3,191 reviews from the [Steam User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) across selected date windows in 2017, 2018, 2019, 2020 and 2026. I randomly selected 40 reviews and 10 reserves per period using fixed seeds. Five unsuitable reviews were replaced with reserves from the same period.
+I collected 3,191 reviews from the [Steam User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) across selected date windows in 2017, 2018, 2019, 2020 and 2026. I sampled 40 primary reviews and 10 reserves per period without replacement using fixed seeds 410–414. Negative means the author's Not Recommended vote (`voted_up=false`). Five reviews were replaced with reserves from the same period.
 
 [**Download the 200-review dataset (CSV)**](data/study_sample_200.csv). It contains the review texts collected on November 26, 2026, project sample IDs, dates, playtime, reviewer metadata and first-round codes. Steam account IDs and source review IDs are omitted.
 
@@ -36,6 +36,14 @@ jupyter lab HCDE410_A4_Proposal.ipynb
 ```
 
 Run the notebook cells in order. The plots and counts use the public CSV and run offline.
+
+Check the original random draw and replacement records with:
+
+```bash
+python scripts/check_sampling.py
+```
+
+The manifest records the 250 sampled positions in the sorted nonblank review pools. This command reproduces those positions and verifies all 200 final sample IDs. To additionally verify the original source texts, provide the original full-frame CSV with `--frame path/to/full_steam_frame_private.csv`; the original 3,191-record frame is retained locally and the public repository includes the 200 analyzed texts.
 
 ## Collect the source data
 

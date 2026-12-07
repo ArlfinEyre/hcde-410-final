@@ -25,11 +25,14 @@ private = Path("data_private")
 private.mkdir(exist_ok=True)
 
 frame_parts, sample_parts, statuses, samples_per_period = [], [], [], {}
+drawn_ranks = {}
 for i, label in enumerate(periods):
     frame, stat = fetch_period(label, max_pages=50, page_size=100, wait_seconds=1.5)
     api_count = stat["matching_reported"]
     if not stat["complete_frame"] or api_count is None or stat["seen_ids"] != api_count:
         raise RuntimeError("Incomplete sampling frame for " + label + ": " + str(stat))
+    if len(frame) != api_count:
+        raise RuntimeError("Some returned reviews failed the inclusion checks: " + label)
     if len(frame) == 0 or frame["review_id"].duplicated().any():
         raise RuntimeError("Missing or duplicate review IDs in " + label)
     stat["validated_review_rows"] = len(frame)
@@ -40,9 +43,12 @@ for i, label in enumerate(periods):
     frame_parts.append(frame)
     eligible = frame[frame["review"].fillna("").str.strip().ne("")].copy()
     eligible["_numeric_id"] = eligible["review_id"].map(int)
-    eligible = eligible.sort_values("_numeric_id").drop(columns="_numeric_id")
-    candidate_count = min(50, len(eligible))
-    picked = eligible.sample(n=candidate_count, random_state=410 + i)
+    eligible = eligible.sort_values("_numeric_id").drop(columns="_numeric_id").reset_index(drop=True)
+    if len(eligible) < 50:
+        raise RuntimeError("Fewer than 50 nonblank reviews in " + label)
+    candidate_count = 50
+    picked = eligible.sample(n=candidate_count, replace=False, random_state=410 + i)
+    drawn_ranks[label] = [int(j) + 1 for j in picked.index]
     picked = picked.reset_index(drop=True).copy()
     picked.insert(0, "selection", ["primary" if j < 40 else "reserve"
                                     for j in range(candidate_count)])
@@ -75,6 +81,14 @@ manifest = {
     "collected_at_utc": datetime.now(timezone.utc).isoformat(),
     "sampling_method": "Complete frames followed by random sample (seed 410+period index) after sorting numeric review IDs",
     "seed_base": 410,
+    "sampling_audit": {
+        "rank_definition": "One-based position in nonblank frame sorted by numeric review ID",
+        "draw_order": "First 40 primary, next 10 reserve",
+        "replace": False,
+        "weights": None,
+        "seed_by_period": {label: 410+i for i, label in enumerate(periods)},
+        "drawn_ranks_1based": drawn_ranks,
+    },
     "filters": {"review_type": "negative", "purchase_type": "Steam",
                 "language": "english", "filter": "Recent",
                 "filter_offtopic_activity": True},

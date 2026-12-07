@@ -41,6 +41,9 @@ assert len(rows) == 200
 assert all(r["review_text"].strip() for r in rows)
 assert not {"review_id", "steamid", "personaname", "profile_url"}.intersection(rows[0])
 assert len({r["sample_id"] for r in rows}) == 200
+
+from check_sampling import check_sampling
+check_sampling()
 periods = Counter(r["period"] for r in rows)
 assert len(periods) == 5 and all(n == 40 for n in periods.values())
 assert all(r["ai_first_pass_F"] in {"F0", "F1", "F2", "F3"} for r in rows)
