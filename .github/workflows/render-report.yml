@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/render-report.yml'
+      - 'HCDE410_A4_Proposal.ipynb'
+      - 'data/study_sample_200.csv'
   workflow_dispatch:
 permissions:
   contents: write
