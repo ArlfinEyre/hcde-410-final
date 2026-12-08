@@ -5,7 +5,7 @@ HCDE 410 · Final project (A7) · Wangshu Gao
 
 **Start here: [Read the A7 report notebook](HCDE410_A4_Proposal.ipynb).** The report and its figures are visible on GitHub.
 
-This study examines what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how complaints vary across five periods. The sample contains 200 English-language negative reviews, 40 per period. The current figures use the first round of coding. Revised coding is complete for the 80 reviews from 2017 and 2018 and remains pending for the other three periods.
+This study examines what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how complaints vary across five periods. The sample contains 200 English-language negative reviews, 40 per period. The current figures use the first round of coding. Revised coding is complete for the 120 reviews from 2017, 2018 and 2019 and remains pending for the other two periods.
 
 ## Data
 
@@ -15,7 +15,7 @@ I collected 3,191 reviews from the [Steam User Reviews API](https://partner.stea
 
 ## How the reviews are coded
 
-The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `revised_F`, `revised_issue_tags`, `revised_framing`, `revised_note` and `revised_uncertainty` for the completed 2017 and 2018 batches. Empty revised fields on the other rows indicate that recoding is pending. The current six issue categories are derived from the first-round tags.
+The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `revised_F`, `revised_issue_tags`, `revised_framing`, `revised_note` and `revised_uncertainty` for the completed 2017–2019 batches. Empty revised fields on the other rows indicate that recoding is pending. The current six issue categories are derived from the first-round tags.
 
 | File | Contents |
 |---|---|
