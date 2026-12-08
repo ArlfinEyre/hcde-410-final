@@ -59,6 +59,6 @@ Keep the review creation/edit dates, edit flag and playtime at review separate f
 
 The 12 earlier annotations informed the first revision. In the subsequent 10-review check, seven human judgments matched the initial AI labels. The three other cases involved a broad redesign request, a privacy allegation and an explicit bug-fix request. The comparison concerns the initial labels; the clarified rules are informed by these cases. Keep the original human judgments private.
 
-**Current status:** Both human checks are complete. The revised coding pass is complete for the 40 reviews in the 2017 period; four periods remain. The revised columns are empty for unprocessed reviews. The first-pass columns remain unchanged until the full analysis is updated.
+**Current status:** Both human checks are complete. The revised coding pass is complete for the 80 reviews in the 2017 and 2018 periods; three periods remain. The revised columns are empty for unprocessed reviews. The first-pass columns remain unchanged until the full analysis is updated.
 
 Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.
