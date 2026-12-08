@@ -15,7 +15,7 @@ I collected 3,191 reviews from the [Steam User Reviews API](https://partner.stea
 
 ## How the reviews are coded
 
-The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 reviews to help refine the guide. The next round will apply the revised guide to all 200 reviews, followed by an independent check of 10 reviews, two per period. The current six issue categories are derived from the first-round tags.
+The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements and will be applied to the full sample. The current six issue categories are derived from the first-round tags.
 
 | File | Contents |
 |---|---|

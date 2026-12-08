@@ -18,6 +18,10 @@ Assign the highest level supported by the review's negative feedback. Base the F
 - “Wait for a patch before buying” or “needs work before it is worth buying” is not by itself a developer request. “Fix the frequent crashes” is F2. A general instruction to fix the game is F2 only if clearly directed at developer action.
 - “Not worth the price” identifies a value concern (F1); general purchase regret alone is F0.
 - A rhetorical question alone is not an explicit request. Read surrounding sentences before deciding.
+- A direct request to fix a named bug is F2. A general request to redesign the game or return to an earlier game's overall approach is F2; a request to restore a particular mechanic or option is F3.
+- A conditional statement explaining why content is overpriced may remain F1. A clear proposal for a particular pricing or packaging change is F3.
+- Code allegations (such as spyware) according to the identifiable issue stated. Use F1 for a specific allegation with no request, even if its factual accuracy is unknown. Use UNCLEAR only when the wording does not support a defensible feedback level.
+- A short but intelligible negative reaction (e.g., “no,” “not fun,” or “unplayable” without a reason) is eligible and receives F0.
 - If the boundary remains ambiguous, flag it and record a short reason. Use UNCLEAR when no F level can be assigned defensibly. Exclude only empty, unintelligible or predominantly non-English reviews; log exclusions and use the preselected reserve from that period.
 
 ## 2. Issue categories (multiple codes)
@@ -54,10 +58,10 @@ Keep the review creation/edit dates, edit flag and playtime at review separate f
 
 1. Refine these rules using the 12 existing human annotations.
 2. Apply the same guide to all 200 original reviews with AI assistance. Record F level, issue labels, framing flags, a short paraphrased reason and any uncertainty.
-3. Independently check a new small sample (planned: 10, two per period) without showing AI labels. Compare and discuss differences, correct affected labels, and report the actual check size.
+3. The student independently checked 10 additional reviews (two per period) without seeing the initial AI labels. Compare the original judgments, discuss the differences, and apply the clarified rules during the full recoding.
 
-Use the 12 earlier annotations to refine the guide. Report the agreement and disagreements in the 10-review check separately. Keep the original human judgments private.
+The 12 earlier annotations informed the first revision. In the subsequent 10-review check, seven human judgments matched the initial AI labels. The three other cases involved a broad redesign request, a privacy allegation and an explicit bug-fix request. The comparison concerns the initial labels; the clarified rules are informed by these cases. Keep the original human judgments private.
 
-**Current status:** Revised guide prepared for the next coding pass. The existing 200 labels and topic mappings are still provisional and have not yet been recoded under this guide.
+**Current status:** The two human checks are complete. Full recoding under the clarified guide is pending; the existing labels remain provisional.
 
 Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.
