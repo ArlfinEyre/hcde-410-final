@@ -5,26 +5,26 @@ HCDE 410 · Final project (A7) · Wangshu Gao
 
 **Start here: [Read the A7 report notebook](HCDE410_A4_Proposal.ipynb).** The report and its figures are visible on GitHub.
 
-This study examines what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how complaints vary across five periods. The sample contains 200 English-language negative reviews, 40 per period. The current figures use the first round of coding. Revised coding is complete for the 120 reviews from 2017, 2018 and 2019 and remains pending for the other two periods.
+This study examines what players criticize in negative Steam reviews of *Sid Meier's Civilization VI*, how specific their feedback is, and how complaints vary across five periods. The sample contains 200 English-language negative reviews, 40 per period. All 200 reviews have been coded using the revised guide. The notebook uses the final coding.
 
 ## Data
 
-I collected 3,191 reviews from the [Steam User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) across selected date windows in 2017, 2018, 2019, 2020 and 2026. I sampled 40 primary reviews and 10 reserves per period without replacement using fixed seeds 410–414. Negative means the author's Not Recommended vote (`voted_up=false`). Five reviews were replaced with reserves from the same period.
+I collected 3,191 reviews from the [Steam User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService) across selected date windows in 2017, 2018, 2019, 2020 and 2026. I sampled 40 primary reviews and 10 reserves per period without replacement using fixed seeds 410–414. Negative means the author's Not Recommended vote (`voted_up=false`). Four primary reviews were replaced with reserves from the same periods. An initially excluded short reaction was restored during the sampling audit.
 
-[**Download the 200-review dataset (CSV)**](data/study_sample_200.csv). It contains the review texts collected on November 26, 2026, project sample IDs, dates, playtime, reviewer metadata and first-round codes. Steam account IDs and source review IDs are omitted.
+[**Download the 200-review dataset (CSV)**](data/study_sample_200.csv). It contains the review texts collected on November 26, 2026, project sample IDs, dates, playtime, reviewer metadata and final codes. Steam account IDs and source review IDs are omitted.
 
 ## How the reviews are coded
 
-The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `revised_F`, `revised_issue_tags`, `revised_framing`, `revised_note` and `revised_uncertainty` for the completed 2017–2019 batches. Empty revised fields on the other rows indicate that recoding is pending. The current six issue categories are derived from the first-round tags.
+The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `feedback_level`, `issue_tags`, `framing`, `coding_note` and `coding_uncertainty`. Issue families are derived from the prefixes of the final tags. Earlier coding versions are preserved in Git history.
 
 | File | Contents |
 |---|---|
 | [Main report notebook](HCDE410_A4_Proposal.ipynb) | Research report, analysis code and figures |
-| [Public study table](data/study_sample_200.csv) | Original texts, metadata and initial codes for 200 reviews |
+| [Public study table](data/study_sample_200.csv) | Original texts, metadata and final codes for 200 reviews |
 | [Coding guide](CODEBOOK.md) | Category definitions, examples and checking procedure |
 | [Sampling manifest](data/stratified_collection_manifest.json) | Date windows, API filters, seeds and counts |
-| [Metadata availability](data/reviewer_metadata_availability.json) | December 2, 2026 collection; all 200 sampled records matched |
-| [Exclusion log](data/exclusions.csv) | Five exclusions and replacements |
+| [Metadata availability](data/reviewer_metadata_availability.json) | December 2, 2026 collection; 199 final sampled records have verified later metadata |
+| [Exclusion log](data/exclusions.csv) | Four exclusions and replacements |
 
 ## Reproduce the analysis
 

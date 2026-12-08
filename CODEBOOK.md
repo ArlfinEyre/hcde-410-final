@@ -34,7 +34,18 @@ Code issues the reviewer criticizes.
 | P | Platform & policy | Launcher; accounts/access; privacy/EULA; customer support |
 | O | Other | A specific issue outside these families; explain briefly |
 
-Choose the most specific issue described. Use these labels to count the broader families. The revised tags use a family prefix (G.ai, G.diplomacy, etc.). Codes are separated by semicolons in the dataset. AI decisions and difficulty bonuses are distinct. For example, a broken launcher can receive both P and T, but a dislike of the launcher alone is P. Missing mod tools or broken mod support is T; criticism of a gameplay rule is G. Do not assign O simply because a review is vague. A review may have no issue codes.
+Choose the most specific issue described. Use these labels to count the broader families. The tags use a family prefix (G.ai, G.diplomacy, etc.). Codes are separated by semicolons in the dataset. Each review counts once per tag or family. A request for troubleshooting help or a refund is not a request to improve the game. AI decisions and difficulty bonuses are distinct. For example, a broken launcher can receive both P and T, but a dislike of the launcher alone is P. Missing mod tools or broken mod support is T; criticism of a gameplay rule is G. Do not assign O simply because a review is vague. A review may have no issue codes.
+
+### Tag dictionary
+
+| Family | Tags |
+|---|---|
+| G | ai (AI behavior), balance (balance/difficulty), diplomacy, combat, city (city/economy), pacing, religion, map, other (other gameplay issues, including multiplayer design without a technical failure) |
+| U | ui (interface/controls), tutorial, visual, audio, localization |
+| T | crash, performance, compat (compatibility/launch failure), online, mod, bug |
+| C | content, dlc, price, paid (monetization model) |
+| P | launcher, access (access/refund/platform restrictions), privacy, support |
+| O | other (specific issue outside the above families) |
 
 ## 3. Framing (multiple flags)
 
@@ -59,6 +70,6 @@ Keep the review creation/edit dates, edit flag and playtime at review separate f
 
 The 12 earlier annotations informed the first revision. In the subsequent 10-review check, seven human judgments matched the initial AI labels. The three other cases involved a broad redesign request, a privacy allegation and an explicit bug-fix request. The comparison concerns the initial labels; the clarified rules are informed by these cases. Keep the original human judgments private.
 
-**Current status:** Both human checks are complete. The revised coding pass is complete for the 120 reviews in the 2017, 2018 and 2019 periods; two periods remain. The revised columns are empty for unprocessed reviews. The first-pass columns remain unchanged until the full analysis is updated.
+Both human checks and the full coding pass are complete. The public dataset contains the final coding columns. The earlier coding versions are preserved in Git history.
 
 Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.

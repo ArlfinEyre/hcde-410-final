@@ -46,9 +46,11 @@ from check_sampling import check_sampling
 check_sampling()
 periods = Counter(r["period"] for r in rows)
 assert len(periods) == 5 and all(n == 40 for n in periods.values())
-assert all(r["ai_first_pass_F"] in {"F0", "F1", "F2", "F3"} for r in rows)
+assert all(r["feedback_level"] in {"F0", "F1", "F2", "F3"} and r["coding_note"].strip() for r in rows)
+assert sum(not r["civ6_total_hours_asof_2026_12"] for r in rows) == 1
+assert any(r["sample_id"] == "CIV6_2026_033" and r["review_text"] == "no" and r["feedback_level"] == "F0" for r in rows)
 with (ROOT / "data/exclusions.csv").open(newline="", encoding="utf-8") as stream:
-    assert len(list(csv.DictReader(stream))) == 5
+    assert len(list(csv.DictReader(stream))) == 4
 
 # Every relative Markdown link should point to a tracked resource.
 for path in (notebook_file, ROOT / "README.md"):
