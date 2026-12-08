@@ -54,5 +54,10 @@
   "private_join_key": "review_id; omitted from public dataset",
   "metadata_not_in_original_snapshot": true,
   "interpretation": "Lifetime playtime, review count, helpful votes, last played and other activity fields reflect a new retrieval snapshot, NOT their values in the original review year",
-  "privacy": "No Steam IDs, names, profile links, avatar or device hardware are stored"
+  "privacy": "No Steam IDs, names, profile links, avatar or device hardware are stored",
+  "final_sample_snapshot": {
+    "records_with_verified_later_metadata": 199,
+    "missing_sample_id": "CIV6_2026_033",
+    "reason": "This primary candidate was restored after the initial metadata join. Original text, dates and playtime at review were recovered from the original frame. Later fields remain blank."
+  }
 }

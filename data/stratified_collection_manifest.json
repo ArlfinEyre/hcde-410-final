@@ -125,8 +125,7 @@
   "sha256_full_private": "16252bf21e0ced699388aebcd154138264a27460fd77060e332c0876485d4e07",
   "sha256_sample_private": "bbfe4289539409ce0aaa5a3fb82d1493fdd6e9efb0daa1081da119cd81911e24",
   "cautions": [
-    "This is a drawn sample, not yet manually coded F0-F3.",
-    "API English labels can be inaccurate; human language validation pending.",
+    "The final sample contains 200 coded reviews; four exclusions remain after the screening audit.",
     "Some reviews are edited after creation, affecting period interpretations.",
     "Equal-sized period strata are not proportional to Steam review volume."
   ],
@@ -419,6 +418,13 @@
       ]
     },
     "verified_against_original_frame": "The original frame matched sha256_full_private. Replaying the draw and the recorded replacements matched all 200 original texts.",
-    "historical_filter_note": "The original request selected Steam purchases. The original local check rejected explicit false for steam_purchase but did not reject missing flags. The original CSV does not retain the vote, language and purchase flags."
+    "historical_filter_note": "The original request selected Steam purchases. The original local check rejected explicit false for steam_purchase but did not reject missing flags. The original CSV does not retain the vote, language and purchase flags.",
+    "final_screening": {
+      "final_n": 200,
+      "replacements": 4,
+      "restored_primary": "CIV6_2026_033",
+      "released_reserve": "CIV6_2026_044",
+      "reason": "The one-word response 'no' is an intelligible negative reaction (F0). The next reserve for the remaining excluded 2026 candidate is CIV6_2026_043."
+    }
   }
 }
