@@ -23,6 +23,9 @@ fetch_period = ns["fetch_period"]
 periods = ns["PERIODS"]
 private = Path("data_private")
 private.mkdir(exist_ok=True)
+for filename in ("full_steam_frame_private.csv", "steam_200_plus_reserves_private.csv", "stratified_collection_manifest.json"):
+    if (private / filename).exists():
+        raise FileExistsError("Existing snapshot: use a fresh clone or archive " + str(private / filename))
 
 frame_parts, sample_parts, statuses, samples_per_period = [], [], [], {}
 drawn_ranks = {}

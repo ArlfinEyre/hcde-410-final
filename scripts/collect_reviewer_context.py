@@ -24,6 +24,9 @@ PERIODS = {
 }
 PRIV = Path("data_private")
 PRIV.mkdir(parents=True, exist_ok=True)
+for filename in ("review_metadata_full_private.csv", "reviewer_metadata_availability.json"):
+    if (PRIV / filename).exists():
+        raise FileExistsError("Existing snapshot: use a fresh clone or archive " + str(PRIV / filename))
 session = requests.Session()
 
 def ts(day, end=False):

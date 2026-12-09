@@ -41,6 +41,31 @@ assert len(rows) == 200
 assert all(r["review_text"].strip() for r in rows)
 assert not {"review_id", "steamid", "personaname", "profile_url"}.intersection(rows[0])
 assert len({r["sample_id"] for r in rows}) == 200
+assert all(float(r["civ6_hours_at_review"]) >= 0 for r in rows)
+assert all(r["review_created_utc"] <= r["review_last_edited_utc"] for r in rows)
+assert all(r["edited_after_creation"] in {"True", "False"} for r in rows)
+assert all(r["issue_tags"] or r["feedback_level"] == "F0" for r in rows)
+assert all(not r["issue_tags"] for r in rows if r["feedback_level"] == "F0")
+valid_tags = set("""G.ai G.balance G.diplomacy G.combat G.city G.pacing G.religion G.map G.other
+U.ui U.tutorial U.visual U.audio U.localization
+T.crash T.performance T.compat T.online T.mod T.bug
+C.content C.dlc C.price C.paid
+P.launcher P.access P.privacy P.support O.other""".split())
+valid_flags = {"previous_game_comparison", "civ5_comparison", "release_readiness", "purchase_advice", "prior_experience"}
+for row in rows:
+    tags = row["issue_tags"].split(";") if row["issue_tags"] else []
+    flags = row["framing"].split(";") if row["framing"] else []
+    assert len(tags) == len(set(tags)) and set(tags) <= valid_tags, row["sample_id"]
+    assert len(flags) == len(set(flags)) and set(flags) <= valid_flags, row["sample_id"]
+    assert "civ5_comparison" not in flags or "previous_game_comparison" in flags
+manifest = json.loads((ROOT / "data/stratified_collection_manifest.json").read_text())
+for row in rows:
+    start, end = manifest["periods"][row["period"]]
+    assert start <= row["review_created_utc"] <= end, row["sample_id"]
+later_fields = ["civ6_total_hours_asof_2026_12", "author_public_reviews_asof_2026_12",
+                "helpful_votes_asof_2026_12", "refunded_asof_2026_12"]
+for field in later_fields:
+    assert [r["sample_id"] for r in rows if not r[field]] == ["CIV6_2026_033"], field
 
 from check_sampling import check_sampling
 check_sampling()
@@ -80,5 +105,31 @@ for index, cell in enumerate(cells):
 
 assert len(namespace["df"]) == 200
 assert sum(namespace["counts"]) == 200
+
+# Check the numerical statements in the fixed report against the computed snapshot.
+assert namespace["counts"].to_dict() == {"F0": 35, "F1": 137, "F2": 19, "F3": 9}
+assert namespace["family_counts"].tolist() == [79, 39, 50, 49, 37, 1]
+assert namespace["topic_counts"] == {
+    "AI opponents": 37, "Balance / difficulty": 28, "Diplomacy": 19,
+    "Combat / units": 16, "Cities / economy": 15, "Pacing / progression": 20,
+    "Religion": 7, "Map / terrain": 8}
+assert namespace["period_F"].values.tolist() == [
+    [5, 26, 5, 4], [5, 27, 5, 3], [7, 28, 3, 2], [7, 27, 6, 0], [11, 29, 0, 0]]
+assert namespace["period_families"].values.tolist() == [
+    [27,18,8,12,3,0], [14,8,7,10,19,0], [14,5,3,18,8,0],
+    [11,4,19,5,5,0], [13,4,13,4,2,1]]
+assert namespace["scope_counts"].tolist() == [32, 47, 86, 35]
+assert namespace["framing_counts"]["civ5_comparison"].tolist() == [20, 16, 12, 5, 4]
+assert namespace["framing_counts"]["release_readiness"].tolist() == [10, 5, 3, 8, 2]
+assert int(namespace["edited"].sum()) == 46
+assert namespace["length_table"][["Reviews", "Requests"]].values.tolist() == [[67,6],[90,9],[43,13]]
+assert namespace["grouped"]["N"].tolist() == [28,27,29,31,39]
+assert namespace["grouped"]["Requests"].tolist() == [7,5,4,5,0]
+assert int(namespace["civ5"].sum()) == 57
+assert int((namespace["civ5"] & namespace["experience"]).sum()) == 20
+assert int(namespace["privacy_months"].sum()) == 15
+assert set(namespace["privacy_months"].index) == {"2018-06", "2018-07"}
+assert int(namespace["df"]["coding_uncertainty"].ne("").sum()) == 41
+print("All reported summary counts match the fixed sample.")
 print("Validation succeeded: 200 unique records, 5 strata, 8 headings, "
       "working links, all analysis cells executed.")

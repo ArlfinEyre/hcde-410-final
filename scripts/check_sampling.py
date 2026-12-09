@@ -51,6 +51,8 @@ def check_sampling(frame_path=None):
                 assert normalize(original["review"]) == normalize(actual["review_text"]), sample_id
                 assert original["created_utc"][:10] == actual["review_created_utc"], sample_id
                 assert original["updated_utc"][:10] == actual["review_last_edited_utc"], sample_id
+                assert abs(float(original["playtime_at_review_hours"]) - float(actual["civ6_hours_at_review"])) <= 0.1, sample_id
+                assert str(original["edited_since_creation"]).lower() == str(actual["edited_after_creation"]).lower(), sample_id
                 matched_texts += 1
     assert len(selected_ids) == len(set(selected_ids)) == len(sample) == 200
     print("Sampling audit: 250 random draw positions and all 200 final sample IDs match.")

@@ -34,7 +34,7 @@ Code issues the reviewer criticizes.
 | P | Platform & policy | Launcher; accounts/access; privacy/EULA; customer support |
 | O | Other | A specific issue outside these families; explain briefly |
 
-Choose the most specific issue described. Use these labels to count the broader families. The tags use a family prefix (G.ai, G.diplomacy, etc.). Codes are separated by semicolons in the dataset. Each review counts once per tag or family. A request for troubleshooting help or a refund is not a request to improve the game. AI decisions and difficulty bonuses are distinct. For example, a broken launcher can receive both P and T, but a dislike of the launcher alone is P. Missing mod tools or broken mod support is T; criticism of a gameplay rule is G. Do not assign O simply because a review is vague. A review may have no issue codes.
+Choose the most specific issue described. Use these labels to count the broader families. The tags use a family prefix (G.ai, G.diplomacy, etc.). Codes are separated by semicolons in the dataset. Each review counts once per tag or family. For F2/F3, the requested change must concern the game, its delivery or the publisher's practices (including pricing and privacy). Requests for personal troubleshooting, refunds or changes to Steam's recommendation interface do not qualify. AI decisions and difficulty bonuses are distinct. For example, a broken launcher can receive both P and T, but a dislike of the launcher alone is P. Missing mod tools or broken mod support is T; criticism of a gameplay rule is G. Do not assign O simply because a review is vague. A review may have no issue codes.
 
 ### Tag dictionary
 

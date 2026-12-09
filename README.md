@@ -15,7 +15,7 @@ I collected 3,191 reviews from the [Steam User Reviews API](https://partner.stea
 
 ## How the reviews are coded
 
-The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `feedback_level`, `issue_tags`, `framing`, `coding_note` and `coding_uncertainty`. Issue families are derived from the prefixes of the final tags. Earlier coding versions are preserved in Git history.
+The [coding guide](CODEBOOK.md) defines four feedback levels: F0 (general dissatisfaction), F1 (specific problem), F2 (improvement request), and F3 (specific remedy). Each review receives one F level and may receive several issue labels. ChatGPT assigned the initial and revised labels by reading the original review texts. I independently annotated 12 pilot reviews and completed an additional 10-review check (two per period). Seven of those ten judgments matched the initial AI labels. The revised guide addresses the disagreements. The dataset contains `feedback_level`, `issue_tags`, `framing`, `coding_note` and `coding_uncertainty`. Issue families are derived from the prefixes of the final tags. Earlier coding versions are preserved in Git history. The counts and plots are reproducible from the fixed final labels; repeating AI-assisted coding may yield different labels.
 
 | File | Contents |
 |---|---|
@@ -35,7 +35,7 @@ python -m pip install -r requirements.txt
 jupyter lab HCDE410_A4_Proposal.ipynb
 ```
 
-Run the notebook cells in order. The plots and counts use the public CSV and run offline.
+Run the notebook cells in order. The plots and counts use the public CSV and run offline. Run `python scripts/check_report.py` to check the sample, report tables and analysis code.
 
 Check the original random draw and replacement records with:
 
@@ -49,7 +49,7 @@ The manifest records the 250 sampled positions in the sorted nonblank review poo
 
 The reviews come from Steam's [User Reviews API](https://partner.steamgames.com/doc/webapi/IUserReviewsService), App ID 289070. The [sampling manifest](data/stratified_collection_manifest.json) records the five date windows, filters, counts and random seeds.
 
-To collect a fresh snapshot, run these commands from the repository root with internet access:
+To collect a fresh snapshot, run these commands from a fresh clone of the repository with internet access. The scripts refuse to overwrite existing local snapshot files:
 
 ```bash
 python scripts/collect_stratified_200.py
