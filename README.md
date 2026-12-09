@@ -1,5 +1,5 @@
-# Beyond Thumbs Down
-### Negative Steam Reviews, Game Systems, and Change Over Time
+# Beyond Gameplay
+### Understanding Negative Steam Reviews of Civilization VI
 
 HCDE 410 · Final project (A7) · Wangshu Gao
 
