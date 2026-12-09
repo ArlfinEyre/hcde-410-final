@@ -62,14 +62,15 @@ Assign a comparison flag when the author actually compares the games. The civ5_c
 
 Keep the review creation/edit dates, edit flag and playtime at review separate from the December 2026 snapshot of lifetime Civ VI hours, public review count and helpful votes. These later values are not historical values. The API does not establish Civ V playtime, ownership of expansions, reviewer demographics or the truth of a claim.
 
-## 5. Coding and checking
+## 5. Human–AI collaborative coding
 
-1. Refine these rules using the 12 existing human annotations.
-2. Apply the same guide to all 200 original reviews with AI assistance. Record F level, issue labels, framing flags, a short paraphrased reason and any uncertainty.
-3. The student independently checked 10 additional reviews (two per period) without seeing the initial AI labels. Compare the original judgments, discuss the differences, and apply the clarified rules during the full recoding.
+1. ChatGPT reads the original review texts and assigns initial feedback levels, issue labels, framing flags and short reasons.
+2. The student separately annotates a subset of the same reviews for feedback specificity and interpretation (22 distinct reviews in total).
+3. Compare the two sets of judgments, discuss disagreements, and clarify the coding rules. Preserve both original judgments and any uncertainty.
+4. ChatGPT applies the revised guide to all 200 reviews, recording the final level, issue labels, framing flags, reason and uncertainty.
 
-The 12 earlier annotations informed the first revision. In the subsequent 10-review check, seven human judgments matched the initial AI labels. The three other cases involved a broad redesign request, a privacy allegation and an explicit bug-fix request. The comparison concerns the initial labels; the clarified rules are informed by these cases. Keep the original human judgments private.
+The single 22-review comparison record combines the early calibration annotations (12 reviews, one ambiguous F level) and the subsequent blind check (10 reviews, two per period, one UNCLEAR judgment). Across the two sets, 15 human labels exactly matched the initial AI labels, five definite labels differed, and two human judgments were uncertain. These are descriptive comparison counts from different stages of a developing guide, not a pooled reliability estimate. The disagreements helped clarify the distinction between complaints and explicit requests, specific proposals and missing features, and identifiable problems and unverified allegations.
 
-Both human checks and the full coding pass are complete. The public dataset contains the final coding columns. The earlier coding versions are preserved in Git history.
+The comparison informed the final coding strategy. It does not mean that both coders independently coded all 200 reviews or that the final labels were independently validated. The public dataset contains the final AI-assisted coding; earlier coding versions are preserved in Git history. The combined record and original human worksheets remain private.
 
 Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.
