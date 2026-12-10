@@ -6,12 +6,12 @@ Read each original review in full. Record the feedback level, criticized issues 
 
 | Code | Question | Rule | Example (invented) |
 |---|---|---|---|
-| F0 — General reaction | Is there an identifiable problem? No. | Expresses dissatisfaction, preference or advice without naming a problem. | “Civ V is better.” |
+| F0 — General reaction | Is there an identifiable problem? No. | General reaction without identifiable critical feedback; may include dissatisfaction, preference, ambiguous praise or advice. | “Civ V is better.” |
 | F1 — Problem | What is wrong? | Names a problem but does not clearly ask for a change. | “The game crashes every turn.” |
 | F2 — Requested change | What should change? | Clearly asks for an improvement or states a desired change. A solution is unnecessary. | “Please fix the crashes.” |
-| F3 — Proposed solution | How should it change? | Proposes a particular feature, rule, option or alternative design. | “Add an option to disable leader animations.” |
+| F3 — Proposed solution | How should it change? | Proposes a particular intervention, feature, rule, option or alternative design. | “Add an option to disable leader animations.” |
 
-Read the full review and assign the highest level supported by its wording. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3.
+Read the full review and assign the highest level supported by its wording. F levels measure expressed feedback specificity, not sentiment, complexity, importance or design value. A detailed F1 may be more useful than an F3. Do not infer a change that the reviewer has not clearly expressed. These clarifications do not change the coding boundaries used for the published labels. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3.
 
 - “The AI is terrible” is F1; “Improve the AI” is F2; “Make AI attacks depend on military strength” is F3.
 - “There is no mute option” is F1; “Add a mute option” is F3. Describing a missing feature alone is a complaint.
@@ -68,10 +68,10 @@ Keep the review creation/edit dates, edit flag and playtime at review separate f
 2. The student separately annotates a subset of the same reviews for feedback specificity and interpretation (22 distinct reviews in total).
 3. Compare the two sets of judgments, discuss disagreements, and clarify the coding rules. Preserve both original judgments and any uncertainty.
 4. ChatGPT applies the revised guide to all 200 reviews, recording the level, issue labels, framing flags, reason and uncertainty.
-5. Human verification (planned): the student samples records from the revised 200-review dataset and checks the labels against the original text using the finalized guide. Prefer a random sample across the five periods, excluding the 22 calibration reviews, and record the initial human judgment before comparing it with the AI label where possible. Preserve the sampled IDs, original labels, disagreements, reasons and any accepted corrections. If verification identifies a recurring coding problem, review other affected records and rerun the analysis.
+5. Human verification (completed): the student inspected 40 revised records (IDs 001–008 per period), discussed three interpretation concerns, and retained the existing classifications. See [the verification record](data/human_verification.md). The student did not independently recode the entire subset, so no accuracy or reliability rate is reported.
 
 The single 22-review comparison record combines the early calibration annotations (12 reviews, one ambiguous F level) and the subsequent blind check (10 reviews, two per period, one UNCLEAR judgment). Across the two sets, 15 human labels exactly matched the initial AI labels, five definite labels differed, and two human judgments were uncertain. These are descriptive comparison counts from different stages of a developing guide, not a pooled reliability estimate. The disagreements helped clarify the distinction between complaints and explicit requests, specific proposals and missing features, and identifiable problems and unverified allegations.
 
-The comparison informed the coding strategy. It does not mean that both coders independently coded all 200 reviews. The additional human verification is pending; its sample size, selections and results will be documented when completed. The public dataset contains the current AI-assisted coding; earlier coding versions are preserved in Git history. The combined record and original human worksheets remain private.
+The comparison informed the coding strategy. It does not mean that both coders independently coded all 200 reviews. The additional human verification is complete. It clarified the meaning and limitations of the F levels without changing the classification rules or the existing labels. The public dataset contains the retained final AI-assisted coding; earlier coding versions are preserved in Git history. The combined record and original human worksheets remain private.
 
 Use project sample IDs in the public dataset. Include review text, metadata, codes and short paraphrased reasons. Keep source review IDs, account IDs and private human worksheets out of the repository.
