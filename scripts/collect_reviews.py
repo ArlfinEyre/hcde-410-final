@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Collect COMPLETE fixed-period Steam review frames and draw seeded samples.
+"""Collect fixed-period Steam review frames and draw seeded samples.
 
-The source collector is the tested fetch_period function in the A5 notebook.
+The source collector is the fetch_period function in the report notebook.
 Save fresh API results and sampling candidates locally as CSV files.
 """
 import hashlib
@@ -12,13 +12,13 @@ from pathlib import Path
 
 import pandas as pd
 
-nb = json.loads(Path("HCDE410_A4_Proposal.ipynb").read_text("utf-8"))
+nb = json.loads(Path("beyond_gameplay.ipynb").read_text("utf-8"))
 code = next("".join(c["source"]) for c in nb["cells"]
             if c["cell_type"] == "code" and "def fetch_period(" in "".join(c["source"]))
 if "RUN_LIVE_PILOT = False" not in code:
     raise RuntimeError("Unexpected source notebook; review it before collecting")
 ns = {}
-exec(compile(code, "A5:fetch_period", "exec"), ns)
+exec(compile(code, "beyond_gameplay:fetch_period", "exec"), ns)
 fetch_period = ns["fetch_period"]
 periods = ns["PERIODS"]
 private = Path("data_private")

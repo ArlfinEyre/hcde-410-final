@@ -9,12 +9,16 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.container import BarContainer
+import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
-notebook_file = ROOT / "HCDE410_A4_Proposal.ipynb"
+notebook_file = ROOT / "beyond_gameplay.ipynb"
 nb = json.loads(notebook_file.read_text(encoding="utf-8"))
 assert nb["nbformat"] == 4
+nbformat.validate(nbformat.read(notebook_file, as_version=4))
 cells = nb["cells"]
 source = lambda cell: "".join(cell.get("source", []))
 main_headings = [
@@ -34,7 +38,7 @@ expected = [
 ]
 assert main_headings == expected, (main_headings, expected)
 
-csv_path = ROOT / "data/study_sample_200.csv"
+csv_path = ROOT / "data/reviews_200.csv"
 with csv_path.open(newline="", encoding="utf-8") as stream:
     rows = list(csv.DictReader(stream))
 assert len(rows) == 200
@@ -58,7 +62,7 @@ for row in rows:
     assert len(tags) == len(set(tags)) and set(tags) <= valid_tags, row["sample_id"]
     assert len(flags) == len(set(flags)) and set(flags) <= valid_flags, row["sample_id"]
     assert "civ5_comparison" not in flags or "previous_game_comparison" in flags
-manifest = json.loads((ROOT / "data/stratified_collection_manifest.json").read_text())
+manifest = json.loads((ROOT / "data/sampling_manifest.json").read_text())
 for row in rows:
     start, end = manifest["periods"][row["period"]]
     assert start <= row["review_created_utc"] <= end, row["sample_id"]
@@ -78,13 +82,13 @@ with (ROOT / "data/exclusions.csv").open(newline="", encoding="utf-8") as stream
     assert len(list(csv.DictReader(stream))) == 4
 
 # Every relative Markdown link should point to a tracked resource.
-for path in (notebook_file, ROOT / "README.md"):
-    md = "\n".join(map(source, cells)) if path == notebook_file else path.read_text(encoding="utf-8")
+for path in [notebook_file, ROOT / "README.md", ROOT / "CODEBOOK.md", ROOT / "data/coding_audit.md"]:
+    md = "\n".join(source(c) for c in cells if c["cell_type"] == "markdown") if path == notebook_file else path.read_text(encoding="utf-8")
     for target in re.findall(r"\]\(([^)]+)\)", md):
         if target.startswith(("http://", "https://", "mailto:", "#")):
             continue
         target = target.split("#")[0].split("?")[0]
-        assert (ROOT / target).exists(), f"Broken {path.name} link: {target}"
+        assert (path.parent / target).exists(), f"Broken {path.name} link: {target}"
 
 # The preserved A5 function must not run network collection by default.
 collector_cells = [
@@ -95,6 +99,18 @@ assert len(collector_cells) == 1
 assert "RUN_LIVE_PILOT = False" in collector_cells[0]
 
 # Execute all notebook code cells in the same Python namespace.
+# Inspect the actual bar data during execution, not saved images.
+plots = []
+def capture_plots(*args, **kwargs):
+    for number in plt.get_fignums():
+        fig = plt.figure(number)
+        fig.canvas.draw()
+        assert len(fig.axes) == 1
+        plots.append([list(c.datavalues) for c in fig.axes[0].containers
+                      if isinstance(c, BarContainer)])
+        plt.close(fig)
+
+plt.show = capture_plots
 namespace = {"__name__": "__main__"}
 for index, cell in enumerate(cells):
     if cell["cell_type"] != "code":
@@ -130,6 +146,30 @@ assert int((namespace["civ5"] & namespace["experience"]).sum()) == 20
 assert int(namespace["privacy_months"].sum()) == 15
 assert set(namespace["privacy_months"].index) == {"2018-06", "2018-07"}
 assert int(namespace["df"]["coding_uncertainty"].ne("").sum()) == 41
-print("All reported summary counts match the fixed sample.")
+assert round(float(namespace["playtime"].median()), 1) == 44.6
+assert namespace["word_count"].groupby(namespace["df"]["period"]).median().reindex(namespace["periods"]).tolist() == [99,39.5,25.5,28.5,19.5]
+for tag, expected_count in [("C.price", 16), ("C.dlc", 11)]:
+    data = namespace["df"]
+    assert int((namespace["contains_tag"](data["issue_tags"], tag) & data["period"].eq("gathering_2019")).sum()) == expected_count
+
+assert plots == [
+    [namespace["counts"].tolist()],
+    [namespace["topic_series"].tolist()],
+    [namespace["family_counts"].sort_values().tolist()],
+    [namespace["period_F"][level].tolist() for level in namespace["levels"]],
+    [namespace["period_families"][name].tolist() for name in namespace["period_families"]],
+    [namespace["scope_counts"].sort_values().tolist()],
+], "Plotted bar data do not match the computed counts"
+
+audit_text = (ROOT / "data/coding_audit.md").read_text(encoding="utf-8")
+calibration_text, verification_text = audit_text.split("## Final human verification", 1)
+calibration_ids = set(re.findall(r"CIV6_\d{4}_\d{3}", calibration_text))
+reviewed = {f"CIV6_{year}_{i:03d}" for year in (2017, 2018, 2019, 2020, 2026)
+            for i in range(1, 9)}
+assert len(calibration_ids) == 22 and len(calibration_ids & reviewed) == 4
+assert calibration_ids | reviewed <= {r["sample_id"] for r in rows}
+assert reviewed <= set(re.findall(r"CIV6_\d{4}_\d{3}", verification_text))
+assert len(calibration_ids | reviewed) == 58
+print("All reported summary counts and six generated charts match the fixed sample.")
 print("Validation succeeded: 200 unique records, 5 strata, 8 headings, "
       "working links, all analysis cells executed.")

@@ -12,3 +12,7 @@ __pycache__/
 *_private_*.zip
 hcde410_private_steam/
 hcde410_stage4/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

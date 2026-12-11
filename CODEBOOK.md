@@ -11,7 +11,7 @@ Read each original review in full. Record the feedback level, criticized issues 
 | F2 — Requested change | What should change? | Clearly asks for an improvement or states a desired change. A solution is unnecessary. | “Please fix the crashes.” |
 | F3 — Proposed solution | How should it change? | Proposes a particular intervention, feature, rule, option or alternative design. | “Add an option to disable leader animations.” |
 
-Read the full review and assign the highest level supported by its wording. F levels measure expressed feedback specificity, not sentiment, complexity, importance or design value. A detailed F1 may be more useful than an F3. Do not infer a change that the reviewer has not clearly expressed. These clarifications do not change the coding boundaries used for the published labels. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3.
+Read the full review and assign the highest level supported by its wording. F levels measure expressed feedback specificity, not sentiment, complexity, importance or design value. A detailed F1 may be more useful than an F3. Do not infer a change that the reviewer has not clearly expressed. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3.
 
 - “The AI is terrible” is F1; “Improve the AI” is F2; “Make AI attacks depend on military strength” is F3.
 - “There is no mute option” is F1; “Add a mute option” is F3. Describing a missing feature alone is a complaint.
@@ -68,7 +68,7 @@ Keep the review creation/edit dates, edit flag and playtime at review separate f
 2. The student separately annotates a subset of the same reviews for feedback specificity and interpretation (22 distinct reviews in total).
 3. Compare the two sets of judgments, discuss disagreements, and clarify the coding rules. Preserve both original judgments and any uncertainty.
 4. ChatGPT applies the revised guide to all 200 reviews, recording the level, issue labels, framing flags, reason and uncertainty.
-5. Human verification (completed): the student inspected 40 revised records (IDs 001–008 per period), discussed three interpretation concerns, and retained the existing classifications. See [the verification record](data/human_verification.md). The student did not independently recode the entire subset, so no accuracy or reliability rate is reported.
+5. Human verification (completed): the student inspected 40 revised records (IDs 001–008 per period), discussed three interpretation concerns, and retained the existing classifications. See [the coding audit](data/coding_audit.md). The student did not independently recode the entire subset, so no accuracy or reliability rate is reported.
 
 The single 22-review comparison record combines the early calibration annotations (12 reviews, one ambiguous F level) and the subsequent blind check (10 reviews, two per period, one UNCLEAR judgment). Across the two sets, 15 human labels exactly matched the initial AI labels, five definite labels differed, and two human judgments were uncertain. These are descriptive comparison counts from different stages of a developing guide, not a pooled reliability estimate. The disagreements helped clarify the distinction between complaints and explicit requests, specific proposals and missing features, and identifiable problems and unverified allegations.
 

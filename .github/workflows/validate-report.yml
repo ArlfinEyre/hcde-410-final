@@ -2,13 +2,14 @@ name: Validate A7 report
 on:
   push:
     paths:
-      - 'HCDE410_A4_Proposal.ipynb'
+      - 'beyond_gameplay.ipynb'
       - 'README.md'
       - 'CODEBOOK.md'
       - 'requirements.txt'
-      - 'data/study_sample_200.csv'
-      - 'data/exclusions.csv'
-      - 'scripts/check_report.py'
+      - 'data/**'
+      - 'scripts/**'
+      - 'LICENSE'
+      - '.gitignore'
       - '.github/workflows/validate-report.yml'
   workflow_dispatch:
 permissions:

@@ -1,10 +1,12 @@
 name: Render A7 notebook outputs
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/render-report.yml'
-      - 'HCDE410_A4_Proposal.ipynb'
-      - 'data/study_sample_200.csv'
+      - 'beyond_gameplay.ipynb'
+      - 'data/reviews_200.csv'
+      - 'requirements.txt'
   workflow_dispatch:
 concurrency:
   group: render-a7-${{ github.ref }}
@@ -24,7 +26,7 @@ jobs:
       - name: Install notebook dependencies
         run: python -m pip install -r requirements.txt
       - name: Execute and save notebook outputs
-        run: jupyter nbconvert --to notebook --execute --inplace HCDE410_A4_Proposal.ipynb --ExecutePreprocessor.timeout=120
+        run: jupyter nbconvert --to notebook --execute --inplace beyond_gameplay.ipynb --ExecutePreprocessor.timeout=120
       - name: Commit the rendered report
         shell: bash
         run: |
@@ -36,7 +38,7 @@ jobs:
             echo "A newer commit exists; skipping this older render."
             exit 0
           fi
-          git add HCDE410_A4_Proposal.ipynb
+          git add beyond_gameplay.ipynb
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Render A7 notebook tables and plots from public sample data"
           if git push origin HEAD:main; then exit 0; fi

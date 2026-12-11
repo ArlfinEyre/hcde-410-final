@@ -8,7 +8,6 @@ import csv
 import io
 import json
 import time
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -92,7 +91,16 @@ for period,(first,last) in PERIODS.items():
         if not batch and len(seen)!=total:raise RuntimeError(period+": empty early page")
         for r in batch:
             rid=str(r.get("recommendationid",""))
-            if not rid or rid in seen: continue
+            if not rid:
+                raise RuntimeError(period + ": review missing source ID")
+            if rid in seen:
+                continue
+            created = r.get("timestamp_created")
+            if (created is None or not ts(first) <= int(created) <= ts(last, True)
+                    or r.get("voted_up") is not False
+                    or r.get("language") != "english"
+                    or r.get("steam_purchase") is not True):
+                raise RuntimeError(period + ": returned review failed the inclusion checks")
             seen.add(rid)
             a=r.get("author") or {}
             # DO NOT store steamid, personaname, profile URL, avatar or hardware spec.

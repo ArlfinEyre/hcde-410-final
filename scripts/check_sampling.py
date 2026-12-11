@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def check_sampling(frame_path=None):
-    manifest = json.loads((ROOT / "data/stratified_collection_manifest.json").read_text())
-    sample = pd.read_csv(ROOT / "data/study_sample_200.csv", keep_default_na=False)
+    manifest = json.loads((ROOT / "data/sampling_manifest.json").read_text())
+    sample = pd.read_csv(ROOT / "data/reviews_200.csv", keep_default_na=False)
     excluded = pd.read_csv(ROOT / "data/exclusions.csv", keep_default_na=False)
     audit = manifest["sampling_audit"]
     frame = None
