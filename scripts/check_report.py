@@ -146,7 +146,8 @@ assert int((namespace["civ5"] & namespace["experience"]).sum()) == 20
 assert int(namespace["privacy_months"].sum()) == 15
 assert set(namespace["privacy_months"].index) == {"2018-06", "2018-07"}
 assert int(namespace["df"]["coding_uncertainty"].ne("").sum()) == 41
-assert round(float(namespace["playtime"].median()), 1) == 44.6
+# Match the rounding used in the displayed pandas summary (ties to even).
+assert float(namespace["playtime"].describe().round(1)["50%"]) == 44.6
 assert namespace["word_count"].groupby(namespace["df"]["period"]).median().reindex(namespace["periods"]).tolist() == [99,39.5,25.5,28.5,19.5]
 for tag, expected_count in [("C.price", 16), ("C.dlc", 11)]:
     data = namespace["df"]
