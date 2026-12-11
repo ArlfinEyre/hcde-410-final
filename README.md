@@ -1,7 +1,7 @@
 # Beyond Gameplay
 ### Understanding Negative Steam Reviews of Civilization VI
 
-HCDE 410 · Final Project (A7) · Oscar Gao
+HCDE 410 · A7 Final Project · Oscar Gao
 
 **[Read the final report](beyond_gameplay.ipynb)** — research report, Python code and figures.
 

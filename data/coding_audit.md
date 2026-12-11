@@ -1,6 +1,6 @@
 # Coding audit
 
-## Calibration (22 reviews)
+## Calibration
 
 The student separately annotated 12 early calibration reviews and 10 additional reviews (two per period, random seed 427). The latter were coded without seeing the initial AI labels. The comparison yielded 15 exact matches, five definite disagreements and two uncertain judgments. These counts describe an evolving guide, not final coding reliability.
 
@@ -9,7 +9,7 @@ The student separately annotated 12 early calibration reviews and 10 additional 
 | Early calibration | `CIV6_2017_028`, `CIV6_2017_006`, `CIV6_2017_013`, `CIV6_2017_015`, `CIV6_2017_037`, `CIV6_2017_011`, `CIV6_2017_032`, `CIV6_2017_018`, `CIV6_2018_028`, `CIV6_2018_037`, `CIV6_2018_011`, `CIV6_2018_023` |
 | Blind check | `CIV6_2017_014`, `CIV6_2017_040`, `CIV6_2018_027`, `CIV6_2018_003`, `CIV6_2019_013`, `CIV6_2019_021`, `CIV6_2020_006`, `CIV6_2020_001`, `CIV6_2026_043`, `CIV6_2026_029` |
 
-## Final human verification (40 reviews)
+## Final human verification
 
 The student reviewed the existing revised coding for 40 of the 200 reviews (20%), selecting sample IDs 001–008 within each of the five periods. This was an inspection of the recorded classifications, not a new blind recoding or a separate random draw. Four reviews overlap with the earlier calibration set: `CIV6_2017_006`, `CIV6_2018_003`, `CIV6_2020_001`, `CIV6_2020_006`. Across the 22 calibration annotations and the 40-record verification, 58 distinct reviews received human attention.
 

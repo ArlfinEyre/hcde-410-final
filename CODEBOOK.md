@@ -2,7 +2,9 @@
 
 Read each original review in full. Record the feedback level, criticized issues and framing flags. Treat the review as the author's reported opinion.
 
-## 1. Feedback specificity (one code)
+## 1. Feedback specificity
+
+Assign one feedback level per review.
 
 | Code | Question | Rule | Example (invented) |
 |---|---|---|---|
@@ -21,7 +23,9 @@ Read the full review and assign the highest level supported by its wording. F le
 - Code specific allegations such as spyware as F1 when no change is requested. Their factual accuracy is a separate question.
 - For ambiguous cases, assign the best-supported level and record the uncertainty. Use UNCLEAR only if no defensible level can be assigned. Exclude only blank, unintelligible or predominantly non-English texts and log the replacement.
 
-## 2. Issue categories (multiple codes)
+## 2. Issue categories
+
+Assign multiple issue codes where applicable.
 
 Code issues the reviewer criticizes.
 
@@ -47,7 +51,9 @@ Choose the most specific issue described. Use these labels to count the broader 
 | P | launcher, access (access/refund/platform restrictions), privacy, support |
 | O | other (specific issue outside the above families) |
 
-## 3. Framing (multiple flags)
+## 3. Framing
+
+Assign all applicable framing flags.
 
 | Flag | When to assign |
 |---|---|

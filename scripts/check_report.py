@@ -27,16 +27,20 @@ main_headings = [
     and source(c).startswith("## ")
 ]
 expected = [
-    "## Introduction / Motivation",
-    "## Background / Related Work",
-    "## Research Questions or Hypotheses",
+    "## Introduction",
+    "## Background",
+    "## Research Questions",
     "## Methodology",
     "## Findings",
-    "## Discussion (Limitations & Implications)",
+    "## Discussion",
     "## Conclusion",
     "## References",
 ]
 assert main_headings == expected, (main_headings, expected)
+# The short section names retain the rubric's required content.
+assert any(source(c).startswith("## Discussion\n") and
+           "### Limitations" in source(c) and "### Implications" in source(c)
+           for c in cells if c["cell_type"] == "markdown")
 
 csv_path = ROOT / "data/reviews_200.csv"
 with csv_path.open(newline="", encoding="utf-8") as stream:
@@ -90,7 +94,7 @@ for path in [notebook_file, ROOT / "README.md", ROOT / "CODEBOOK.md", ROOT / "da
         target = target.split("#")[0].split("?")[0]
         assert (path.parent / target).exists(), f"Broken {path.name} link: {target}"
 
-# The preserved A5 function must not run network collection by default.
+# The collection function must not run network collection by default.
 collector_cells = [
     source(c) for c in cells if c["cell_type"] == "code"
     and "def fetch_period(" in source(c)
