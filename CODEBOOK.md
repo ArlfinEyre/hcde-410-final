@@ -13,7 +13,7 @@ Assign one feedback level per review.
 | F2 — Requested change | What should change? | Clearly asks for an improvement or states a desired change. A solution is unnecessary. | “Please fix the crashes.” |
 | F3 — Proposed solution | How should it change? | Proposes a particular intervention, feature, rule, option or alternative design. | “Add an option to disable leader animations.” |
 
-Read the full review and assign the highest level supported by its wording. F levels measure expressed feedback specificity, not sentiment, complexity, importance or design value. A detailed F1 may be more useful than an F3. Do not infer a change that the reviewer has not clearly expressed. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3.
+Read the full review and assign the highest level supported by its wording. F levels measure expressed feedback specificity, not sentiment, complexity, importance or design value. A detailed F1 may be more useful than an F3. Do not infer a change that the reviewer has not clearly expressed. One explicit request anywhere in the review is enough for F2, even if the rest describes problems. A named solution qualifies for F3. F2/F3 changes must concern the game, its delivery or the publisher's practices, including pricing and privacy. Requests for personal troubleshooting, refunds or changes to Steam's recommendation interface do not qualify.
 
 - “The AI is terrible” is F1; “Improve the AI” is F2; “Make AI attacks depend on military strength” is F3.
 - “There is no mute option” is F1; “Add a mute option” is F3. Describing a missing feature alone is a complaint.
@@ -25,31 +25,18 @@ Read the full review and assign the highest level supported by its wording. F le
 
 ## 2. Issue categories
 
-Assign multiple issue codes where applicable.
+Assign the most specific applicable tags for issues the reviewer criticizes. Separate tags with semicolons; count each review once per tag and once per family. The prefix identifies the issue family.
 
-Code issues the reviewer criticizes.
-
-| Code | Family | More specific focus |
-|---|---|---|
-| G | Game systems | AI opponents; balance/difficulty; diplomacy; combat; city management/economy; pacing/progression; religion; map/terrain; other named mechanics |
-| U | Interface & presentation | UI/controls; tutorials/accessibility; visual style; audio; localization |
-| T | Technical & online | Crashes; performance; compatibility; online/multiplayer failure; broken updates or mod support |
-| C | Content & pricing | Missing content; DLC/expansions; price/value; paid-content model |
-| P | Platform & policy | Launcher; accounts/access; privacy/EULA; customer support |
-| O | Other | A specific issue outside these families; explain briefly |
-
-Choose the most specific issue described. Use these labels to count the broader families. The tags use a family prefix (G.ai, G.diplomacy, etc.). Codes are separated by semicolons in the dataset. Each review counts once per tag or family. For F2/F3, the requested change must concern the game, its delivery or the publisher's practices (including pricing and privacy). Requests for personal troubleshooting, refunds or changes to Steam's recommendation interface do not qualify. AI decisions and difficulty bonuses are distinct. For example, a broken launcher can receive both P and T, but a dislike of the launcher alone is P. Missing mod tools or broken mod support is T; criticism of a gameplay rule is G. Do not assign O simply because a review is vague. A review may have no issue codes.
-
-### Tag dictionary
-
-| Family | Tags |
+| Family | Tags and meanings |
 |---|---|
-| G | ai (AI behavior), balance (balance/difficulty), diplomacy, combat, city (city/economy), pacing, religion, map, other (other gameplay issues, including multiplayer design without a technical failure) |
-| U | ui (interface/controls), tutorial, visual, audio, localization |
-| T | crash, performance, compat (compatibility/launch failure), online, mod, bug |
-| C | content, dlc, price, paid (monetization model) |
-| P | launcher, access (access/refund/platform restrictions), privacy, support |
-| O | other (specific issue outside the above families) |
+| G — Game systems | `G.ai` — AI behavior; `G.balance` — balance/difficulty; `G.diplomacy` — diplomacy; `G.combat` — combat/units; `G.city` — city management/economy; `G.pacing` — pacing/progression; `G.religion` — religion; `G.map` — map/terrain; `G.other` — other gameplay mechanics, including nontechnical multiplayer design |
+| U — Interface & presentation | `U.ui` — interface/controls; `U.tutorial` — tutorials/accessibility; `U.visual` — visual style; `U.audio` — audio; `U.localization` — localization |
+| T — Technical & online | `T.crash` — crashes; `T.performance` — performance; `T.compat` — compatibility/launch failure; `T.online` — online/multiplayer failure; `T.mod` — mod tools/support; `T.bug` — bugs or broken updates |
+| C — Content & pricing | `C.content` — missing content; `C.dlc` — DLC/expansions; `C.price` — price/value; `C.paid` — monetization model |
+| P — Platform & policy | `P.launcher` — launcher; `P.access` — accounts/access/refund/platform restrictions; `P.privacy` — privacy/EULA; `P.support` — customer support |
+| O — Other | `O.other` — a specific issue outside the above families; explain briefly |
+
+Distinguish AI decisions from difficulty bonuses. A broken launcher may receive both P and T tags; dislike of the launcher alone belongs to P. Missing mod tools or broken mod support belong to T, while criticism of a gameplay rule belongs to G. Leave the tags blank when no specific issue is identified rather than assigning O.
 
 ## 3. Framing
 
